@@ -1,4 +1,4 @@
-baseURL = "https://NDTH-101105.github.io/fcaj-report/"
+baseURL = "https://ndth-101105.github.io/fcaj-report/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
