@@ -1,0 +1,2 @@
+{{- $src := .Get "src" | strings.TrimPrefix "/" | relURL -}}
+<img src="{{ $src }}"{{ with .Get "alt" }} alt="{{ . }}"{{ end }}{{ with .Get "class" }} class="{{ . }}"{{ end }}>

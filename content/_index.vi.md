@@ -26,7 +26,7 @@ chapter : false
 **Thời gian thực tập:** Từ ngày 15/06/2026 đến ngày 14/08/2026
 
 
-<img src="/images/avatar.jpg" alt="avatar" class="avatar-img">
+{{< img src="/images/avatar.jpg" alt="avatar" class="avatar-img" >}}
 
 ### Nội dung báo cáo
 
