@@ -148,6 +148,14 @@ a:hover {
   border-color: var(--MENU-SECTION-HR-color);
 }
 
+/* Native <option> popups render on a light background regardless of the
+   dark sidebar theme, so the inherited light menu text color needs an
+   explicit dark override here or the language names become unreadable. */
+#select-language option {
+  color: #323235;
+  background-color: #fff;
+}
+
 #navigation a.nav-prev,
 #navigation a.nav-next {
   color: #f19e39 !important;
