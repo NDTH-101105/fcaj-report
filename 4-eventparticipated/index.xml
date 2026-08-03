@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Event Participated on Internship Report</title><link>https://ndth-101105.github.io/fcaj-report/4-eventparticipated/</link><description>Recent content in Event Participated on Internship Report</description><generator>Hugo</generator><language>en</language><atom:link href="https://ndth-101105.github.io/fcaj-report/4-eventparticipated/index.xml" rel="self" type="application/rss+xml"/><item><title>Event 1</title><link>https://ndth-101105.github.io/fcaj-report/4-eventparticipated/4.1-event1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/4-eventparticipated/4.1-event1/</guid><description>&lt;h1 id="report-agentic-ai-buildweek--demo-day-the-journey-of-building-ai-agent-products">REPORT: &amp;ldquo;AGENTIC AI BUILDWEEK – DEMO DAY: THE JOURNEY OF BUILDING AI AGENT PRODUCTS&amp;rdquo;&lt;/h1>
+&lt;hr>
+&lt;h3 id="purpose-of-the-event">Purpose Of The Event&lt;/h3>
+&lt;ul>
+&lt;li>Provide a playground for young people (students, interns, working professionals) to build AI agent products under time pressure (the &amp;ldquo;Agentic AI BuildWeek&amp;rdquo; hackathon, co-organized with JFund — one of the largest VC firms, short for Venture Capital, i.e. a fund that invests in early-stage startups, in Ho Chi Minh City)&lt;/li>
+&lt;li>Give competing teams a chance to come back and share their journey, technical architecture, and hands-on lessons learned after the competition — not just present the final product, but also the team dynamics and the pressure of working against the clock&lt;/li>
+&lt;li>Inspire the community (especially interns) to actively sign up for future AI hackathons&lt;/li>
+&lt;li>Showcase real-world applications of AWS Bedrock AgentCore (AWS&amp;rsquo;s platform for building and running AI agents — AI systems capable of planning, calling tools, and making multi-step decisions on their own, rather than simply answering a single question like a regular chatbot)&lt;/li>
+&lt;/ul>
+&lt;h3 id="speakers--presenters">Speakers / Presenters&lt;/h3>
+&lt;ul>
+&lt;li>&lt;strong>Mr. Joseph Marazzota&lt;/strong> – Head of Technology, ASEAN (AWS) – opening remarks&lt;/li>
+&lt;li>&lt;strong>Mr. Nguyễn Gia Hưng&lt;/strong> – Head of Solution Architect, Vietnam (AWS) – guest, award presentation&lt;/li>
+&lt;li>5 competing teams took turns sharing their journey and demoing their products:
+&lt;ol>
+&lt;li>&lt;strong>Team Agentic AI&lt;/strong> – 1st Prize, Agentic AI Track&lt;/li>
+&lt;li>&lt;strong>Team Signal C&lt;/strong> (previously named Dream AI) – 2nd Prize&lt;/li>
+&lt;li>&lt;strong>Team BL&lt;/strong> – a group of working professionals, bringing a Solution Architect&amp;rsquo;s real-world perspective&lt;/li>
+&lt;li>&lt;strong>Team 3K&lt;/strong> – first hackathon experience for the whole team&lt;/li>
+&lt;li>&lt;strong>Team Six Pillar&lt;/strong> – 6 members, building a solution for the banking and finance industry&lt;/li>
+&lt;/ol>
+&lt;/li>
+&lt;/ul>
+&lt;h3 id="key-highlights">Key Highlights&lt;/h3>
+&lt;h4 id="opening-remarks-mr-joseph-marazzota">Opening Remarks (Mr. Joseph Marazzota)&lt;/h4>
+&lt;ul>
+&lt;li>Shared his own 20-year journey in technology, from working with mainframe systems (older, large-scale server systems commonly found in banks, where every change was made very cautiously and slowly) to the industry&amp;rsquo;s shift toward continuous release&lt;/li>
+&lt;li>Emphasized that the current generation has a major advantage: with AI agents, product releases can now happen every minute instead of every quarter, and encouraged young people to boldly challenge outdated ways of working&lt;/li>
+&lt;/ul>
+&lt;h4 id="team-1--agentic-ai-1st-prize">Team 1 — Agentic AI (1st Prize)&lt;/h4>
+&lt;ul>
+&lt;li>Problem: build a conversational ordering agent for KFC. The team drew a lesson from McDonald&amp;rsquo;s well-known incident, where its ordering AI once misunderstood customer intent and registered an absurdly large order by mistake, eventually forcing McDonald&amp;rsquo;s to discontinue that AI system&lt;/li>
+&lt;li>Solution: a multi-channel chatbot running directly on Zalo and WhatsApp, letting customers order food right inside a chat window they already use, without downloading an app or creating an account — reducing friction in the buying experience&lt;/li>
+&lt;li>Architecture: chose AWS Bedrock AgentCore over plain Lambda, because AgentCore comes with built-in memory (agent memory) that remembers each customer&amp;rsquo;s order history across multiple chat sessions; KFC&amp;rsquo;s menu data was collected using Tiny Fish (an AI-powered web scraping tool), since no official API was available&lt;/li>
+&lt;li>Cost &amp;amp; performance: estimated at about $0.006 per order, roughly $88/month for 500 orders/day, with an end-to-end latency of only about 2–3 seconds&lt;/li>
+&lt;/ul>
+&lt;h4 id="team-2--signal-c-previously-dream-ai-2nd-prize">Team 2 — Signal C (previously Dream AI, 2nd Prize)&lt;/h4>
+&lt;ul>
+&lt;li>Problem: businesses want to learn from competitors&amp;rsquo; strategies, but the relevant information (financial reports, statements from investor calls, etc.) is scattered across many different sources&lt;/li>
+&lt;li>Solution: an agent that automatically gathers and synthesizes those scattered signals into a complete picture of a competitor&amp;rsquo;s strategy, along with an estimate of how feasible and beneficial it would be to adopt a similar strategy&lt;/li>
+&lt;li>Tech stack: AWS Bedrock AgentCore, LangFuse (an observability tool for monitoring and debugging agent behavior), Tiny Fish + Apify for web scraping&lt;/li>
+&lt;li>Key lesson shared: the team noted that many ideas &amp;ldquo;learned in school&amp;rdquo; (e.g. a to-do list app, an HR management tool) may sound technically sound, but fail to convince investors in the real market because they&amp;rsquo;re already oversaturated — no matter how sophisticated the technology is, it can&amp;rsquo;t overcome the barrier of not solving an actual business pain point&lt;/li>
+&lt;/ul>
+&lt;h4 id="team-3--bl">Team 3 — BL&lt;/h4>
+&lt;ul>
+&lt;li>Problem: Solution Architects (SAs — engineers who design cloud infrastructure for enterprise clients) are often asked to turn around an architecture and a cost estimate within 1–2 days, sometimes overnight&lt;/li>
+&lt;li>Solution: an app that takes natural-language input and automatically generates a system architecture diagram (similar to draw.io), which users can edit directly; the AI then produces a cost estimate and generates infrastructure code in the form of IaC (Infrastructure as Code — describing and provisioning infrastructure through code instead of manual setup, e.g. using CloudFormation or Terraform), with the option to deploy straight to AWS once confirmed&lt;/li>
+&lt;li>Highlight: shortens a process that traditionally takes several days of manual work (receive requirements → hand-draw the architecture → manually write IaC → go back and forth with the client) down to just a few hours&lt;/li>
+&lt;/ul>
+&lt;h4 id="team-4--3k">Team 4 — 3K&lt;/h4>
+&lt;ul>
+&lt;li>Distinctive trait: this was the team&amp;rsquo;s first hackathon, and 3 of the 5 members had no prior AWS cloud background&lt;/li>
+&lt;li>Problem: monitoring and managing crowd density in areas prone to congestion, such as airport gates, checkpoints, or supermarkets&lt;/li>
+&lt;li>Solution: a camera-based monitoring system using YOLO (a family of deep learning models for real-time object detection in images/video — here used to detect and count people) combined with ByteTrack (an algorithm that assigns an ID and continuously tracks each person throughout a video, avoiding double-counting as people move around) to count people within user-defined &amp;ldquo;zones&amp;rdquo; drawn directly on the camera feed; an AI agent was added to play two roles: an autonomous monitor (automatically analyzing and alerting when an area gets too crowded) and an operator co-pilot (an assistant that operators can query about the system&amp;rsquo;s status)&lt;/li>
+&lt;li>Infrastructure: Kinesis Video Stream to ingest the video feed, Fargate to run the YOLO model; the team chose YOLOv26-small over a larger variant to balance accuracy against cost (a larger model had previously cost $48 in just 3 hours of testing on SageMaker)&lt;/li>
+&lt;/ul>
+&lt;h4 id="team-5--six-pillar">Team 5 — Six Pillar&lt;/h4>
+&lt;ul>
+&lt;li>Problem: traditional bank AML (Anti-Money Laundering) systems generate as many as 90–95% false-positive alerts, with each case taking about 3 hours and $20–25 in labor cost to review manually&lt;/li>
+&lt;li>Solution — the &amp;ldquo;Adaptive Workflow Engine&amp;rdquo;, a 3-layer architecture:
+&lt;ul>
+&lt;li>Layer 1 (Fast Detection): Kinesis Data Stream ingests transactions → a Lambda function extracts features (feature engineering) → an XGBoost model running on Bedrock scores risk from 0 to 1 → a rule-based gate decides whether to raise an alert, quickly and cheaply filtering out the vast majority (90–95%) of transactions&lt;/li>
+&lt;li>Layer 2 (Investigation): an orchestrator agent calls three specialized sub-agents — customer profile check (KYC – Know Your Customer), money-flow check, and sanctions/blacklist check — combined with RAG (Retrieval-Augmented Generation, a technique that lets an LLM look up external documents, here legal texts and money-laundering typologies, before answering) to compile an &amp;ldquo;evidence file&amp;rdquo;; two independent LLMs then make and cross-verify the decision (to reduce hallucination — the AI generating false information) before producing one of three outcomes: Dismiss, Hold (for further review), or Escalate (to a human)&lt;/li>
+&lt;li>Layer 3 (Case Management): a dashboard for human case reviewers to make the final call, complete with the evidence and the agent&amp;rsquo;s step-by-step reasoning trace for later auditing&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>Enterprise trust: the team emphasized three pillars needed for a financial institution to trust such a system — Security (KMS, IAM, Secrets Manager, GuardDuty, Security Hub), Monitoring (CloudWatch, X-Ray), and Human-in-the-loop (a human always makes the final call on high-risk cases)&lt;/li>
+&lt;li>The team pointed out that a similar approach is being pursued by some major fintech organizations, through partnerships with Anthropic to build agents for handling financial-crime cases&lt;/li>
+&lt;/ul>
+&lt;h3 id="what-was-learned">What Was Learned&lt;/h3>
+&lt;h4 id="product-design-mindset">Product Design Mindset&lt;/h4>
+&lt;ul>
+&lt;li>A lesson repeated by all 5 teams: no matter how powerful the technology, it means nothing without correctly identifying the real pain point and keeping the scope appropriate for the hackathon&amp;rsquo;s time limit&lt;/li>
+&lt;li>An MVP (Minimum Viable Product — just enough functionality to demonstrate the idea) matters more than an architecture that looks impressive on paper but can&amp;rsquo;t actually run a demo&lt;/li>
+&lt;/ul>
+&lt;h4 id="technical-architecture-for-ai-agents">Technical Architecture For AI Agents&lt;/h4>
+&lt;ul>
+&lt;li>Choosing AWS Bedrock AgentCore over plain Lambda was a recurring choice, mainly because AgentCore provides built-in agent memory, preserving context across a user&amp;rsquo;s session without needing to build session management from scratch&lt;/li>
+&lt;li>A multi-agent pattern — one orchestrator plus several specialized sub-agents — appeared across multiple teams, as a way to break a complex problem into more manageable pieces&lt;/li>
+&lt;li>Using two independent LLMs to cross-verify each other, combined with guardrails (hard-coded rules that block logically invalid output), proved to be an effective way to increase reliability when deploying AI agents in sensitive domains like finance&lt;/li>
+&lt;li>Human-in-the-loop is essentially mandatory for any high-risk problem — AI should accelerate and support decisions, not fully replace human judgment&lt;/li>
+&lt;/ul>
+&lt;h4 id="operations--cost">Operations &amp;amp; Cost&lt;/h4>
+&lt;ul>
+&lt;li>Estimating costs across different usage tiers (min/mid/max) and identifying cost bottlenecks tied to third-party services (such as Tiny Fish, Apify, LangFuse) early on is essential before taking a hackathon project toward production&lt;/li>
+&lt;/ul>
+&lt;h4 id="teamwork--presentation-skills">Teamwork &amp;amp; Presentation Skills&lt;/h4>
+&lt;ul>
+&lt;li>Clearly defining each member&amp;rsquo;s role (AI/backend/frontend/presentation, etc.) from the start is crucial to avoid wasting time within the hackathon&amp;rsquo;s 24–48 hour limit&lt;/li>
+&lt;li>Thorough preparation for the demo and architecture explanation matters, since judges often ask deep questions to gauge how well a team understands its own problem — being asked a lot of questions is usually a sign of genuine interest, not a bad sign&lt;/li>
+&lt;/ul>
+&lt;h3 id="application-to-my-work">Application To My Work&lt;/h3>
+&lt;ul>
+&lt;li>The multi-agent pattern (one orchestrator + several specialized sub-agents) can be a useful reference when designing complex AI pipelines for personal projects&lt;/li>
+&lt;li>The principle of &amp;ldquo;cross-verification with two independent LLMs&amp;rdquo; can be applied to AI tasks that require high reliability, to reduce the risk of hallucination&lt;/li>
+&lt;li>AWS Bedrock AgentCore is worth considering whenever an agent needs to retain context across multiple interactions, instead of manually building a custom session-storage mechanism&lt;/li>
+&lt;/ul>
+&lt;h3 id="experience-at-the-event">Experience At The Event&lt;/h3>
+&lt;p>Attending the &amp;ldquo;Agentic AI BuildWeek&amp;rdquo; Demo Day was a different kind of experience compared to a typical workshop, since this was a chance to hear the real, first-hand journeys of five competing teams — from the initial confusion of not knowing where to start, through disagreements over ideas, all-nighters to meet the deadline, and finally standing up to present in front of the judges.&lt;/p></description></item><item><title>Event 2</title><link>https://ndth-101105.github.io/fcaj-report/4-eventparticipated/4.2-event2/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/4-eventparticipated/4.2-event2/</guid><description>&lt;h1 id="report-fc-community-day-career-journeys-voice-ai-devops-agent-and-amazon-q-in-the-enterprise">REPORT: &amp;ldquo;FC COMMUNITY DAY: CAREER JOURNEYS, VOICE AI, DEVOPS AGENT AND AMAZON Q IN THE ENTERPRISE&amp;rdquo;&lt;/h1>
+&lt;h3 id="purpose-of-the-event">Purpose Of The Event&lt;/h3>
+&lt;ul>
+&lt;li>FC Community Day is a monthly event that brings together speakers from various companies to share their experiences and real-world perspectives from the enterprise environment&lt;/li>
+&lt;li>Provides a multi-angle view: from personal career-development stories to specific AI agent products/services actually being deployed for businesses (infrastructure operations, voice AI, DevOps, HR recruitment, security)&lt;/li>
+&lt;li>Connects the student/intern community with working professionals and startup founders, giving a clearer picture of the job market and hiring needs in a fast-moving AI landscape&lt;/li>
+&lt;/ul>
+&lt;h3 id="speakers">Speakers&lt;/h3>
+&lt;ul>
+&lt;li>&lt;strong>Steve Trần&lt;/strong> - Founder, Cloud Thinker&lt;/li>
+&lt;li>&lt;strong>Hiếu Nghị&lt;/strong> - Renova Cloud&lt;/li>
+&lt;li>&lt;strong>Kiệt&lt;/strong> - A video/demo development team&lt;/li>
+&lt;li>&lt;strong>Đạt Trung&lt;/strong> - Founder &amp;amp; CEO, R AI&lt;/li>
+&lt;li>&lt;strong>Bảo&lt;/strong> and &lt;strong>Nguyên&lt;/strong> - Cloud Engineers, Cloud Kinetics&lt;/li>
+&lt;li>&lt;strong>Trường&lt;/strong> - AI Solution, Noventiq&lt;/li>
+&lt;li>&lt;strong>Minh Anh&lt;/strong> - Solution Sales, Noventiq&lt;/li>
+&lt;li>&lt;strong>Nguyễn Toàn&lt;/strong> - AWS Security Builder&lt;/li>
+&lt;/ul>
+&lt;h3 id="key-highlights">Key Highlights&lt;/h3>
+&lt;h4 id="session-1--career-journey--cloud-thinker-steve-trần">Session 1 — Career journey &amp;amp; Cloud Thinker (Steve Trần)&lt;/h4>
+&lt;ul>
+&lt;li>Shared his personal journey: starting out manually fixing servers at a contact-center company, then self-studying AWS Cloud (after failing the Azure certification a few times before switching), earning AWS Developer/Solution Architect certifications in under a year, working at FPT, and then joining the AWS Vietnam team as a Solution Architect — all within about 4 years&lt;/li>
+&lt;li>Raised a candid question about market trends: many companies are now applying AI across every department, and some have cut back on hiring junior developers in favor of senior engineers who work well alongside AI — he encouraged students to gain real business-environment experience early (through internships)&lt;/li>
+&lt;li>Introduced Cloud Thinker — an agentic platform dedicated to cloud infrastructure operations, addressing core problems such as:
+&lt;ul>
+&lt;li>Incident response: an agent that investigates issues (e.g. a payment error on a banking app) faster than a human — in minutes rather than hours&lt;/li>
+&lt;li>Code/infra review: since coding speed has surged thanks to AI while QA/testing hasn&amp;rsquo;t kept pace, Cloud Thinker reviews every infrastructure change before it reaches production&lt;/li>
+&lt;li>FinOps (cloud cost optimization): the AI handles usage-dashboard monitoring that used to require a dedicated FinOps team, letting some clients redirect that headcount to product development&lt;/li>
+&lt;li>Security: automating &amp;ldquo;pentest&amp;rdquo;-style security testing (mimicking white-hat/black-hat hacker behavior) that companies normally only run quarterly or annually&lt;/li>
+&lt;li>DevOps support for teams (in a Squad model) that don&amp;rsquo;t have a dedicated DevOps role&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>A particularly notable Q&amp;amp;A on multi-agent vs. single-agent architecture: a student answered that multi-agent helps optimize model selection per task (smaller models for simple tasks, stronger reasoning models for the main agent) and avoids &amp;ldquo;context dilution&amp;rdquo; (the main agent doesn&amp;rsquo;t have to hold everything). Steve confirmed that Cloud Thinker spent nearly 2 years researching this exact question: their conclusion was that a well-designed single super-agent can handle 90–95%+ of tasks on its own, but a specialized multi-agent architecture (each agent with a smaller context and fixed scope) is still worthwhile for two reasons — cost/context optimization, and role-based access control (controlling each agent&amp;rsquo;s permissions by role, similar to how team members have different responsibilities)&lt;/li>
+&lt;li>Distinguished Cloud Thinker from coding agents like Claude Code/Kiro: coding tools are optimized for code changes (lower immediate risk), whereas operating directly in production requires far more layers of approval, and must handle dozens of simultaneous environment connections without a spike in hallucination or cost&lt;/li>
+&lt;li>A lesson on selling to enterprise: deploying a new system means the business has to change nearly 50% of its existing operating processes — Cloud Thinker addresses this with a fully managed service (priced roughly 10x higher than the SaaS version) to support customers through that transition&lt;/li>
+&lt;/ul>
+&lt;h4 id="session-2--voice-ai-nghị-kiệt-trung---r-ai">Session 2 — Voice AI (Nghị, Kiệt, Trung - R AI)&lt;/h4>
+&lt;ul>
+&lt;li>Nghị introduced two common Voice AI architectures: (1) a direct speech-to-speech model (receives audio, processes it, returns audio), and (2) a three-component pipeline: speech-to-text → an LLM processes the text → text-to-speech&lt;/li>
+&lt;li>Kiệt gave a live demo of an English-language voice agent answering questions about MacBook Pro products, deployed on AWS Bedrock AgentCore combined with a Knowledge Base (a knowledge repository the agent can query for product information)&lt;/li>
+&lt;li>Trung (CEO of R AI, a former founder in the US whose company was acquired by a Google subsidiary in 2021, who returned to Vietnam in 2024) explained why the R AI team chose the three-component architecture instead of speech-to-speech for the voice agents they&amp;rsquo;re deploying at VPBank and VIB:
+&lt;ol>
+&lt;li>Vietnamese is a low-resource language (limited training data), so current speech-to-speech models — trained mostly on English — don&amp;rsquo;t handle Vietnamese well, whereas text-based LLMs (like the GPT family) handle Vietnamese fairly well&lt;/li>
+&lt;li>Banks need tight, real-time control (guardrails) over exactly what the AI says — only feasible with an intermediate text step for moderation&lt;/li>
+&lt;li>Tool calling (calling functions/APIs to perform real actions, e.g. locking a bank card) is currently much stronger in text-based LLMs than in speech-to-speech models&lt;/li>
+&lt;/ol>
+&lt;/li>
+&lt;li>Notable technical details: the entire pipeline is streamed (speech converts to text immediately, text flows straight into the LLM, the LLM&amp;rsquo;s output streams directly to speech, with no step waiting to fully complete) to minimize latency; handling Vietnamese-specific challenges such as detecting gender from voice (to use the correct pronouns &amp;ldquo;anh/chị&amp;rdquo;), detecting the right moment to pause or let the customer keep talking, and avoiding the AI talking over the customer&lt;/li>
+&lt;li>Production requirements for large enterprises: letting customers edit scripts/prompts themselves, audit logs and versioning (like GitHub&amp;rsquo;s change history), knowledge-base integration, and a natural human-handoff mechanism when the AI can&amp;rsquo;t handle a case&lt;/li>
+&lt;li>Q&amp;amp;A on regional accents: training data includes roughly 10–20% regional-accent samples; standard vocabulary with a different accent is handled fine, but genuinely region-specific words remain a challenge; some clients want the AI to automatically switch its accent to match the caller&amp;rsquo;s region — the R AI team considers this unnecessary in most cases, except for specific use cases like sales calls or debt-reminder calls, where a voice closer to the customer&amp;rsquo;s regional accent improves engagement&lt;/li>
+&lt;/ul>
+&lt;h4 id="session-3--devops-agent-bảo-nguyên---cloud-kinetics">Session 3 — DevOps Agent (Bảo, Nguyên - Cloud Kinetics)&lt;/h4>
+&lt;ul>
+&lt;li>Problem: as systems grow, incident investigation suffers from fragmented telemetry (logs and traces scattered across CloudWatch, X-Ray, etc.), knowledge gaps (different domains/teams each hold a different piece of the picture), and constant interruption from back-and-forth digging — driving up both time-to-detect (MTTD) and time-to-recover (MTTR)&lt;/li>
+&lt;li>Solution — DevOps AI Agent, built on six pillars:
+&lt;ol>
+&lt;li>Context: based on the concept of an Agent Space (a logical container defining which resources/environments the agent may access); the agent learns the system and builds a topology map representing its understanding, which users can review and refine via chat; it also accumulates skill and memory over time through handling incidents&lt;/li>
+&lt;li>Control: access permissions are governed by the Agent Space (e.g. restricted by resource tags), with support for private connections to closed-off resources&lt;/li>
+&lt;li>Integration: extended via MCP (a protocol connecting the agent to external tools/data) — note the agent can only observe what has already been exported to logs; it won&amp;rsquo;t SSH into a machine to pull logs that were never exported&lt;/li>
+&lt;li>Collaboration: accessible via web, Slack, or ServiceNow; setup is as simple as enabling it from the AWS Console&lt;/li>
+&lt;li>Cost-effectiveness: billed by actual runtime (not by infrastructure or tokens), at roughly $0.083/second across all task types (chat, research, topology generation)&lt;/li>
+&lt;/ol>
+&lt;/li>
+&lt;li>A four-step operating flow: (1) Classify and aggregate logs/traces upon a trigger (an alert, an API call, or a direct chat request); (2) Investigate — form hypotheses based on the topology and logs, test them to determine the root cause; (3) Propose a mitigation plan — note the agent only proposes, it does not auto-execute, since the design goal is safety; a human decides whether to carry it out; (4) Recommend systemic improvements to reduce the chance of recurrence, based on the history of prior investigations&lt;/li>
+&lt;li>Live demo: set up an agent space for an e-commerce app running on ECS behind an ALB (took ~15 minutes for the agent to learn the infrastructure and map ~300 relationships); simulated a DoS-style attack (1,000 requests/second from 10 ECS tasks); started an investigation from the symptom &amp;ldquo;the app is loading very slowly&amp;rdquo;; the agent ran 5 parallel sub-investigations, identified the root cause (a traffic surge at the ALB pushing latency from 6 to 12 seconds), and proposed a 4-step remediation plan (prepare – validate – execute – post-validate) with copy-pasteable terminal commands; after stopping the attacking ECS tasks, the app returned to normal&lt;/li>
+&lt;li>Conditions for the DevOps Agent to be effective: (1) the system must have good observability (sufficient logs, metrics, alerts, deployment history); (2) it delivers the most value in large systems with many services/teams — for a small single-service system, an engineer can usually troubleshoot faster on their own; (3) the agent is always recommend-only, never replacing human decision-making&lt;/li>
+&lt;li>Real-world case studies mentioned: a university cut incident-resolution time from 2 hours to roughly 28 minutes (a 77% reduction in MTTR); a restaurant-technology platform (ZenChef) found an IAM misconfiguration root cause in about 20 minutes (a 75% reduction); a major Japanese telecom (KDDI) cut incident-resolution time from weeks to days&lt;/li>
+&lt;li>The DevOps Agent is currently free to trial for 2 months (infrastructure costs still apply)&lt;/li>
+&lt;/ul>
+&lt;h4 id="session-4--amazon-q-for-hr-trường-minh-anh---noventiq">Session 4 — Amazon Q for HR (Trường, Minh Anh - Noventiq)&lt;/h4>
+&lt;ul>
+&lt;li>HR challenges in the AI era: manual CV screening tends to miss key talent, candidate evaluation relies on gut feeling due to a lack of standardized benchmarks, and some HR teams upload candidate information to public AI tools, creating data-security risk — the result is a higher mis-hire rate, longer time-to-hire, team burnout, and delayed projects&lt;/li>
+&lt;li>Solution: an agentic AI assistant that not only answers questions but can also carry out tasks (turning an answer into an action), with key features including:
+&lt;ul>
+&lt;li>Domain-specific custom agents (a recruitment agent, a policy-Q&amp;amp;A agent, a sales-support agent, etc.)&lt;/li>
+&lt;li>A research feature that synthesizes information from multiple sources (the web plus internal documents), with the ability to keep refining the output without losing context&lt;/li>
+&lt;li>Automatic business intelligence (BI)-style reporting for financial/HR data&lt;/li>
+&lt;li>Flow &amp;amp; Automate: automating repetitive tasks (drafting emails, updating trackers, etc.)&lt;/li>
+&lt;li>Flexible data connectivity via Spaces (permission-scoped data spaces), file uploads, or direct connections to SharePoint/Outlook/OneDrive (Microsoft ecosystem), Gmail/Google Drive (Google Workspace), relational databases, Jira, Salesforce, GitHub, S3, or self-hosted MCP servers — not locked into any single ecosystem&lt;/li>
+&lt;li>Runs on Bedrock models (Nova, Claude), with a local zone in Vietnam to keep data resident in-country&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>Live demo: created an &amp;ldquo;HR Talent Review Assistant&amp;rdquo; skill from a single Markdown file describing the instructions and processing steps (collect data, extract candidate information, determine seniority level), then activated the skill to have the agent: (1) generate a sample job description (JD) for a &amp;ldquo;Junior Cloud Engineer&amp;rdquo; role, (2) scan a folder of CVs and match them against the JD, scoring each candidate (strong/good/low/very low) with reasoning and an estimated appropriate salary, (3) export a visual HTML report summarizing the evaluation results&lt;/li>
+&lt;li>The team also demonstrated &amp;ldquo;vibe coding&amp;rdquo; (describing requirements to AI instead of writing code by hand) a simple recruitment-pipeline tracker app&lt;/li>
+&lt;/ul>
+&lt;h4 id="session-5--securely-connecting-amazon-q-to-an-mcp-server-toàn-nghị">Session 5 — Securely connecting Amazon Q to an MCP server (Toàn, Nghị)&lt;/h4>
+&lt;ul>
+&lt;li>Problem: connecting Amazon Q directly to an MCP server over a public endpoint opens up several security risks — exposure to DoS attacks, exposure to man-in-the-middle attacks (an attacker sitting in between to intercept data), and violation of data-residency or zero-trust requirements&lt;/li>
+&lt;li>Solution: use a VPC connection (a private connection within AWS&amp;rsquo;s internal network infrastructure) to place Amazon Q in the same VPC as the MCP server, avoiding the public internet entirely&lt;/li>
+&lt;li>Architecture: Amazon Q → VPC Interface Endpoint → Route 53 Resolver (private DNS resolution, only queryable from inside the VPC) → an Application Load Balancer (ALB, using ACM-integrated TLS encryption) → an EC2 instance hosting the MCP server, all within a private subnet, with no public endpoint exposed&lt;/li>
+&lt;li>Live demo: showed that public access to the MCP server was zero; resolved internal DNS via a bastion host; ran queries against the MCP server (checking logs, latency, running services) through Amazon Q&amp;rsquo;s private connection in real time&lt;/li>
+&lt;li>Q&amp;amp;A on cost: this private setup adds costs for the Route 53 Resolver (&lt;del>$180), the EC2 host, the ALB (&lt;/del>$32/month), plus data-transfer costs — a total estimate of roughly $250–350/month for a mid-sized project, not accounting for heavier data transfer at higher query volumes; the speaker noted that a proper estimate requires a dedicated sizing session based on a business&amp;rsquo;s actual data volume&lt;/li>
+&lt;/ul>
+&lt;h3 id="what-was-learned">What Was Learned&lt;/h3>
+&lt;h4 id="design-mindset">Design Mindset&lt;/h4>
+&lt;ul>
+&lt;li>Choosing between single-agent and multi-agent architecture isn&amp;rsquo;t an absolute answer — it depends on the specific problem: a well-designed single agent can handle most tasks, but a multi-agent setup better optimizes cost/context and provides finer-grained role-based access control in larger, multi-team systems&lt;/li>
+&lt;li>For problems directly touching production (infrastructure, finance, banking), the principle of safety over speed should always take priority: the agent proposes, a human decides whether to execute&lt;/li>
+&lt;/ul>
+&lt;h4 id="technical-architecture">Technical Architecture&lt;/h4>
+&lt;ul>
+&lt;li>For Vietnamese-language Voice AI (a low-resource language), the three-component architecture (speech-to-text → LLM → text-to-speech) is currently more practical than direct speech-to-speech, especially when content control and strong tool-calling capability are required&lt;/li>
+&lt;li>Streaming the entire pipeline (from speech to response) is a key factor in reducing perceived latency for users&lt;/li>
+&lt;li>The six-pillar model of the DevOps Agent (Context – Control – Integration – Collaboration – Cost-effectiveness) is a useful framework for evaluating any agentic platform for infrastructure operations&lt;/li>
+&lt;li>Connecting an agent to an MCP server via a private VPC connection instead of a public endpoint is a security pattern worth adopting for any enterprise integration involving sensitive data&lt;/li>
+&lt;/ul>
+&lt;h4 id="operational--business-strategy">Operational &amp;amp; Business Strategy&lt;/h4>
+&lt;ul>
+&lt;li>Selling an AI agent solution to an enterprise means the customer has to change most of their existing operating processes — a managed/transition-support service (even at a higher price) can be the key to getting customers to accept that change&lt;/li>
+&lt;li>For a startup, finding a &amp;ldquo;champion customer&amp;rdquo; who provides a real business problem to map an idea against matters just as much as jumping straight into building rather than overthinking at the start&lt;/li>
+&lt;/ul>
+&lt;h3 id="application-to-my-work">Application To My Work&lt;/h3>
+&lt;ul>
+&lt;li>When designing an agent system for my own work, I can ask the same question Steve raised: does a single agent already handle 90%+ of tasks well enough, before investing in a more complex multi-agent architecture&lt;/li>
+&lt;li>Apply the principle &amp;ldquo;the agent proposes, the human executes&amp;rdquo; to any high-risk automated task&lt;/li>
+&lt;li>Reference the pattern of connecting an agent to data/tools via an MCP server placed on a private network whenever stronger security is needed&lt;/li>
+&lt;/ul>
+&lt;h3 id="experience-at-the-event">Experience at the event&lt;/h3>
+&lt;p>Attending this month&amp;rsquo;s FC Community Day was a much more varied experience than a typical single-topic workshop, since there were five separate sessions with very different content and style — from a personal career story, to specific agent products for infrastructure operations, voice, DevOps, recruitment, and security.&lt;/p></description></item><item><title>Event 3</title><link>https://ndth-101105.github.io/fcaj-report/4-eventparticipated/4.3-event3/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/4-eventparticipated/4.3-event3/</guid><description>&lt;h1 id="report-agent-forge--deep-dive-day-1">REPORT: &amp;ldquo;AGENT FORGE – DEEP DIVE DAY 1&amp;rdquo;&lt;/h1>
+&lt;hr>
+&lt;h3 id="purpose-of-the-event">Purpose Of The Event&lt;/h3>
+&lt;ul>
+&lt;li>Introduce the fundamentals of Agentic AI and explain how AI agents differ from traditional chatbot applications.&lt;/li>
+&lt;li>Provide participants with a comprehensive understanding of Amazon Bedrock AgentCore and its core components, including Runtime, Gateway, and Identity.&lt;/li>
+&lt;li>Demonstrate how modern AI agents are built using standardized communication protocols such as Model Context Protocol (MCP) and Agent-to-Agent (A2A).&lt;/li>
+&lt;li>Guide participants through deploying a production-ready AI agent, integrating external tools and knowledge bases, and building a secure web interface with Amazon Cognito authentication.&lt;/li>
+&lt;li>Prepare participants for the following hands-on labs by introducing the architecture, deployment workflow, and best practices for enterprise AI systems.&lt;/li>
+&lt;/ul>
+&lt;h3 id="speakers--presenters">Speakers / Presenters&lt;/h3>
+&lt;ul>
+&lt;li>&lt;strong>Mr. Nghia Tran&lt;/strong> – Agentic Solutions Architect (SA), AWS First Cloud Journey AI&lt;/li>
+&lt;li>&lt;strong>Mr. Anh Pham&lt;/strong> – Cloud Consultant, G-AsiaPacific Vietnam&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h3 id="key-highlights">Key Highlights&lt;/h3>
+&lt;h4 id="workshop-introduction">Workshop Introduction&lt;/h4>
+&lt;ul>
+&lt;li>The workshop began by explaining the current gap between AI prototypes and production-ready AI systems. While building a simple AI chatbot is relatively straightforward, deploying an enterprise-grade AI agent requires much stronger considerations regarding security, identity, runtime isolation, memory, monitoring, evaluation, and governance.&lt;/li>
+&lt;li>The presenters emphasized that the objective of the three-day workshop was not only to learn Amazon Bedrock AgentCore, but also to understand the complete lifecycle of building trustworthy AI agents suitable for real-world production environments.&lt;/li>
+&lt;li>Participants were informed that, throughout the workshop, AI coding assistants such as Kiro would generate most implementation code, allowing developers to focus on architecture, design decisions, and production trade-offs instead of writing boilerplate code manually.&lt;/li>
+&lt;/ul>
+&lt;h4 id="introduction-to-agentic-ai">Introduction to Agentic AI&lt;/h4>
+&lt;ul>
+&lt;li>The workshop introduced Agentic AI as software systems capable of reasoning, planning, making decisions, and executing multi-step tasks autonomously on behalf of users or organizations.&lt;/li>
+&lt;li>Unlike traditional conversational AI, an AI agent continuously observes its environment, maintains memory, invokes external tools, and adapts its behavior based on changing contexts.&lt;/li>
+&lt;li>The presenters also described four levels of AI autonomy: Simple Assistants, Deterministic Agents, Autonomous Agents, and Agentic Virtual Workers. Each level increases the ability of AI systems to perform more complex tasks while reducing human intervention.&lt;/li>
+&lt;li>A key message throughout this session was that organizations should choose an appropriate level of autonomy according to business requirements rather than always pursuing fully autonomous AI.&lt;/li>
+&lt;/ul>
+&lt;h4 id="the-basic-agent-architecture">The Basic Agent Architecture&lt;/h4>
+&lt;ul>
+&lt;li>The workshop presented the fundamental architecture of an AI agent consisting of an LLM, memory, goals, tools, observations, guardrails, user interactions, and actions.&lt;/li>
+&lt;li>Memory enables agents to retain contextual information across conversations, while tools allow interaction with external APIs, databases, search engines, and enterprise services.&lt;/li>
+&lt;li>Guardrails and observations ensure that AI behavior remains safe, reliable, and aligned with organizational policies during execution.&lt;/li>
+&lt;/ul>
+&lt;h4 id="model-context-protocol-mcp-and-agent-to-agent-a2a">Model Context Protocol (MCP) and Agent-to-Agent (A2A)&lt;/h4>
+&lt;ul>
+&lt;li>One of the central topics was the introduction of Model Context Protocol (MCP), an open protocol that standardizes communication between AI agents and external tools.&lt;/li>
+&lt;li>MCP enables agents to access resources, prompts, APIs, databases, knowledge bases, and cloud services through a unified communication interface instead of requiring custom integrations for every application.&lt;/li>
+&lt;li>The workshop also introduced Agent-to-Agent (A2A), a communication protocol that enables AI agents developed using different frameworks to collaborate efficiently.&lt;/li>
+&lt;li>Together, MCP and A2A provide the foundation for scalable enterprise AI ecosystems where multiple specialized agents cooperate to solve complex tasks.&lt;/li>
+&lt;/ul>
+&lt;h4 id="strands-agents-sdk">Strands Agents SDK&lt;/h4>
+&lt;ul>
+&lt;li>The presenters introduced Strands Agents SDK as an open-source framework designed to simplify AI agent development.&lt;/li>
+&lt;li>The SDK provides built-in support for native tools, MCP servers, AWS services, and custom model providers while requiring only a small amount of application code.&lt;/li>
+&lt;li>Participants learned that Strands allows rapid prototyping without sacrificing extensibility, making it suitable for both experimentation and production deployments.&lt;/li>
+&lt;/ul>
+&lt;h4 id="kiro-ai-ide">Kiro AI IDE&lt;/h4>
+&lt;ul>
+&lt;li>Kiro was presented as an AI-powered Integrated Development Environment designed specifically for agent-assisted software development.&lt;/li>
+&lt;li>Instead of focusing solely on code generation, Kiro follows a specification-driven development workflow where planning, architecture, implementation, testing, deployment, and maintenance are coordinated through AI assistance.&lt;/li>
+&lt;li>The presenters emphasized that developers remain responsible for system architecture and engineering decisions, while Kiro automates repetitive implementation tasks.&lt;/li>
+&lt;/ul>
+&lt;h4 id="amazon-bedrock-agentcore-overview">Amazon Bedrock AgentCore Overview&lt;/h4>
+&lt;ul>
+&lt;li>Amazon Bedrock AgentCore was introduced as a managed platform for building, deploying, connecting, securing, and optimizing AI agents in production.&lt;/li>
+&lt;li>The platform supports any AI framework and any foundation model while providing integrated services such as Runtime, Gateway, Memory, Identity, Browser, Code Interpreter, Observability, Evaluation, Guardrails, Registry, and Policy.&lt;/li>
+&lt;li>Rather than requiring developers to assemble these capabilities independently, AgentCore provides a unified ecosystem specifically designed for enterprise AI applications.&lt;/li>
+&lt;li>Throughout the presentation, the speakers repeatedly emphasized that production AI requires much more than selecting a language model; infrastructure, governance, monitoring, and security are equally important.&lt;/li>
+&lt;/ul>
+&lt;h4 id="amazon-bedrock-agentcore-runtime">Amazon Bedrock AgentCore Runtime&lt;/h4>
+&lt;ul>
+&lt;li>The workshop then explored AgentCore Runtime, a secure serverless runtime environment responsible for executing AI agents and scaling them automatically according to workload.&lt;/li>
+&lt;li>Runtime supports multiple frameworks, Docker containers, Python SDK, command-line deployment, and dynamic scaling without requiring developers to manage virtual machines or Kubernetes clusters.&lt;/li>
+&lt;li>Each runtime session executes in an isolated Firecracker MicroVM, protecting user data and ensuring secure execution between independent sessions.&lt;/li>
+&lt;li>Runtime also supports long-running workloads, asynchronous execution, persistent storage, streaming communication, and multimodal interactions, making it suitable for complex enterprise AI applications.&lt;/li>
+&lt;li>Several deployment methods were demonstrated, including the AgentCore Python SDK, AgentCore CLI, and Runtime Console, illustrating how AI agents can be deployed with only a few commands.&lt;/li>
+&lt;/ul>
+&lt;h4 id="hands-on-lab-overview">Hands-on Lab Overview&lt;/h4>
+&lt;ul>
+&lt;li>During the practical session, participants prepared their development environment and deployed a basic AI agent using Amazon Bedrock AgentCore Runtime.&lt;/li>
+&lt;li>The lab introduced the deployment workflow using AgentCore CLI and demonstrated how to configure runtime environments, invoke deployed agents, and integrate external tools through MCP.&lt;/li>
+&lt;li>Participants also learned how to connect Knowledge Bases, prepare a simple Web UI, and integrate Amazon Cognito authentication as the foundation for future production-ready AI applications.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h3 id="what-was-learned">What Was Learned&lt;/h3>
+&lt;h4 id="building-production-ready-ai-agents">Building Production-ready AI Agents&lt;/h4>
+&lt;ul>
+&lt;li>Building a production AI agent requires more than a large language model. Runtime, security, identity, memory, monitoring, and evaluation are all essential components.&lt;/li>
+&lt;li>Amazon Bedrock AgentCore brings these capabilities together in a unified platform, making enterprise AI development more efficient.&lt;/li>
+&lt;/ul>
+&lt;h4 id="agentic-ai-and-modern-architecture">Agentic AI and Modern Architecture&lt;/h4>
+&lt;ul>
+&lt;li>AI agents differ from traditional chatbots by being able to reason, use tools, maintain memory, and complete multi-step tasks.&lt;/li>
+&lt;li>MCP and Agent-to-Agent (A2A) communication provide standardized ways for agents to connect with external tools and collaborate with other agents.&lt;/li>
+&lt;/ul>
+&lt;h4 id="runtime-and-deployment">Runtime and Deployment&lt;/h4>
+&lt;ul>
+&lt;li>AgentCore Runtime offers a secure serverless environment with session isolation, automatic scaling, and support for long-running workloads.&lt;/li>
+&lt;li>The hands-on lab demonstrated how AI agents can be deployed and integrated with external services using AgentCore Runtime.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h3 id="application-to-my-work">Application To My Work&lt;/h3>
+&lt;ul>
+&lt;li>The workshop provided a clearer understanding of how production AI systems are designed using Amazon Bedrock AgentCore.&lt;/li>
+&lt;li>MCP and AgentCore Runtime can be applied to future AI projects that require secure deployment and integration with external services.&lt;/li>
+&lt;li>The deployment workflow and best practices introduced during the workshop will be valuable when developing scalable cloud-based AI applications.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h3 id="experience-at-the-event">Experience At The Event&lt;/h3>
+&lt;p>Attending the Agent Forge Deep Dive Day 1 workshop provided valuable insights into how modern AI agents are designed and deployed in production environments. Instead of focusing only on foundation models, the workshop emphasized the complete architecture required to build secure, scalable, and reliable AI applications on AWS.&lt;/p></description></item></channel></rss>

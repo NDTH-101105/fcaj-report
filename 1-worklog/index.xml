@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Worklog on Internship Report</title><link>https://ndth-101105.github.io/fcaj-report/1-worklog/</link><description>Recent content in Worklog on Internship Report</description><generator>Hugo</generator><language>en</language><atom:link href="https://ndth-101105.github.io/fcaj-report/1-worklog/index.xml" rel="self" type="application/rss+xml"/><item><title>Week 1 Worklog</title><link>https://ndth-101105.github.io/fcaj-report/1-worklog/1.1-week1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/1-worklog/1.1-week1/</guid><description>&lt;h3 id="week-1-objectives">Week 1 Objectives&lt;/h3>
+&lt;ul>
+&lt;li>Become familiar with the FCAJ internship program and AWS learning roadmap.&lt;/li>
+&lt;li>Learn the fundamental Cloud Computing concepts and AWS services required for the project.&lt;/li>
+&lt;li>Complete the introductory AWS workshops to prepare the development environment.&lt;/li>
+&lt;li>Kick off the Cloud-based E-Wallet project by analyzing requirements and planning the implementation.&lt;/li>
+&lt;/ul>
+&lt;h3 id="tasks-completed-this-week">Tasks Completed This Week&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Day&lt;/th>
+ &lt;th>Task&lt;/th>
+ &lt;th>Start Date&lt;/th>
+ &lt;th>Completion Date&lt;/th>
+ &lt;th>References&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Monday&lt;/td>
+ &lt;td>Attended the FCAJ orientation session, reviewed the learning roadmap and workshop requirements, formed the project team, selected the &lt;strong>Cloud-based E-Wallet&lt;/strong> topic, and assigned responsibilities.&lt;/td>
+ &lt;td>15/06/2026&lt;/td>
+ &lt;td>15/06/2026&lt;/td>
+ &lt;td>FCAJ YouTube Playlist: &lt;a href="https://www.youtube.com/playlist?list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i">https://www.youtube.com/playlist?list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Tuesday&lt;/td>
+ &lt;td>Studied Cloud Computing fundamentals and the AWS Free Tier program, including account creation and the $200 credit cost-management structure.&lt;/td>
+ &lt;td>16/06/2026&lt;/td>
+ &lt;td>16/06/2026&lt;/td>
+ &lt;td>AWS Study Group Workshop: &lt;a href="https://000001.awsstudygroup.com/vi/">https://000001.awsstudygroup.com/vi/&lt;/a>&lt;br>AWS Documentation: &lt;a href="https://docs.aws.amazon.com/">https://docs.aws.amazon.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Wednesday&lt;/td>
+ &lt;td>Learned IAM concepts including Root User, IAM Users, IAM Groups, IAM Roles and Multi-Factor Authentication (MFA). Completed the IAM workshop and configured user permissions.&lt;/td>
+ &lt;td>17/06/2026&lt;/td>
+ &lt;td>17/06/2026&lt;/td>
+ &lt;td>AWS Study Group (IAM Workshop): &lt;a href="https://000002.awsstudygroup.com/vi/">https://000002.awsstudygroup.com/vi/&lt;/a>&lt;br>AWS IAM User Guide: &lt;a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">https://docs.aws.amazon.com/IAM/latest/UserGuide/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thursday&lt;/td>
+ &lt;td>Installed Git, Docker Desktop, Visual Studio Code, Hugo and AWS CLI. Completed the AWS CLI workshop and verified connectivity to the AWS account.&lt;/td>
+ &lt;td>18/06/2026&lt;/td>
+ &lt;td>18/06/2026&lt;/td>
+ &lt;td>AWS Study Group (AWS CLI Workshop): &lt;a href="https://000011.awsstudygroup.com/">https://000011.awsstudygroup.com/&lt;/a>&lt;br>AWS CLI User Guide: &lt;a href="https://docs.aws.amazon.com/cli/latest/userguide/">https://docs.aws.amazon.com/cli/latest/userguide/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Friday&lt;/td>
+ &lt;td>Analyzed the Cloud-based E-Wallet requirements, identified the core features, selected the AWS services (EC2, RDS, Amazon S3 and IAM), created the GitHub repository and initialized the project structure.&lt;/td>
+ &lt;td>19/06/2026&lt;/td>
+ &lt;td>19/06/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="weekly-achievements">Weekly Achievements&lt;/h3>
+&lt;ul>
+&lt;li>Understood the objectives and learning roadmap of the FCAJ internship.&lt;/li>
+&lt;li>Acquired the fundamental knowledge of Cloud Computing and AWS services.&lt;/li>
+&lt;li>Successfully completed the introductory AWS workshops on AWS Account, IAM and AWS CLI.&lt;/li>
+&lt;li>Prepared the development environment with Git, Docker Desktop, Hugo, Visual Studio Code and AWS CLI.&lt;/li>
+&lt;li>Completed the initial requirement analysis, project planning and repository setup for the Cloud-based E-Wallet project.&lt;/li>
+&lt;/ul></description></item><item><title>Week 2 Worklog</title><link>https://ndth-101105.github.io/fcaj-report/1-worklog/1.2-week2/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/1-worklog/1.2-week2/</guid><description>&lt;h3 id="week-2-objectives">Week 2 Objectives&lt;/h3>
+&lt;ul>
+&lt;li>Learn the AWS services required to deploy cloud applications.&lt;/li>
+&lt;li>Understand Amazon EC2, Amazon VPC and Security Groups.&lt;/li>
+&lt;li>Complete the networking and compute workshops on AWS.&lt;/li>
+&lt;li>Design the cloud architecture and initialize the Cloud-based E-Wallet project.&lt;/li>
+&lt;/ul>
+&lt;h3 id="tasks-completed-this-week">Tasks Completed This Week&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Day&lt;/th>
+ &lt;th>Task&lt;/th>
+ &lt;th>Start Date&lt;/th>
+ &lt;th>Completion Date&lt;/th>
+ &lt;th>References&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Monday&lt;/td>
+ &lt;td>Studied Amazon EC2, Instance Types, AMIs, Key Pairs and Security Groups. Completed the EC2 workshop by launching an instance and connecting through SSH.&lt;/td>
+ &lt;td>22/06/2026&lt;/td>
+ &lt;td>22/06/2026&lt;/td>
+ &lt;td>FCAJ YouTube Playlist&lt;br>AWS Study Group (Amazon EC2 Workshop): &lt;a href="https://000004.awsstudygroup.com/vi/">https://000004.awsstudygroup.com/vi/&lt;/a>&lt;br>Amazon EC2 Documentation: &lt;a href="https://docs.aws.amazon.com/ec2/">https://docs.aws.amazon.com/ec2/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Tuesday&lt;/td>
+ &lt;td>Learned Amazon VPC, Public and Private Subnets, Route Tables and Internet Gateway. Completed the VPC networking workshop.&lt;/td>
+ &lt;td>23/06/2026&lt;/td>
+ &lt;td>23/06/2026&lt;/td>
+ &lt;td>AWS Study Group (Amazon VPC Workshop): &lt;a href="https://000003.awsstudygroup.com/vi/">https://000003.awsstudygroup.com/vi/&lt;/a>&lt;br>Amazon VPC Documentation: &lt;a href="https://docs.aws.amazon.com/vpc/">https://docs.aws.amazon.com/vpc/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Wednesday&lt;/td>
+ &lt;td>Designed the initial cloud architecture for the Cloud-based E-Wallet system. Identified the AWS services required for the backend, database and storage components.&lt;/td>
+ &lt;td>24/06/2026&lt;/td>
+ &lt;td>24/06/2026&lt;/td>
+ &lt;td>AWS Architecture Center: &lt;a href="https://aws.amazon.com/architecture/">https://aws.amazon.com/architecture/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thursday&lt;/td>
+ &lt;td>Initialized the backend project, designed the source code structure, implemented the basic REST API framework and designed the database schema for User, Wallet and Transaction entities.&lt;/td>
+ &lt;td>25/06/2026&lt;/td>
+ &lt;td>25/06/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Friday&lt;/td>
+ &lt;td>Conducted a team review of the system architecture, standardized the GitHub workflow and planned the development tasks for the following week.&lt;/td>
+ &lt;td>26/06/2026&lt;/td>
+ &lt;td>26/06/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="weekly-achievements">Weekly Achievements&lt;/h3>
+&lt;ul>
+&lt;li>Gained a solid understanding of Amazon EC2, Amazon VPC and Security Groups.&lt;/li>
+&lt;li>Successfully completed the introductory EC2 and VPC workshops.&lt;/li>
+&lt;li>Finished the initial cloud architecture design for the Cloud-based E-Wallet project.&lt;/li>
+&lt;li>Initialized the backend project and completed the first version of the database schema.&lt;/li>
+&lt;li>Established the team collaboration workflow and prepared for the implementation phase.&lt;/li>
+&lt;/ul></description></item><item><title>Week 3 Worklog</title><link>https://ndth-101105.github.io/fcaj-report/1-worklog/1.3-week3/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/1-worklog/1.3-week3/</guid><description>&lt;h3 id="week-3-objectives">Week 3 Objectives&lt;/h3>
+&lt;ul>
+&lt;li>Learn Amazon RDS and database management on AWS.&lt;/li>
+&lt;li>Complete the Amazon RDS workshop.&lt;/li>
+&lt;li>Develop the database and core backend functionalities for the Cloud-based E-Wallet project.&lt;/li>
+&lt;li>Connect the backend application to the database.&lt;/li>
+&lt;/ul>
+&lt;h3 id="tasks-completed-this-week">Tasks Completed This Week&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Day&lt;/th>
+ &lt;th>Task&lt;/th>
+ &lt;th>Start Date&lt;/th>
+ &lt;th>Completion Date&lt;/th>
+ &lt;th>References&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Monday&lt;/td>
+ &lt;td>Studied Amazon RDS, supported database engines, DB Instance configuration, backup strategies and Multi-AZ deployment. Completed the introductory Amazon RDS workshop.&lt;/td>
+ &lt;td>29/06/2026&lt;/td>
+ &lt;td>29/06/2026&lt;/td>
+ &lt;td>FCAJ YouTube Playlist&lt;br>AWS Study Group (Amazon RDS Workshop): &lt;a href="https://000005.awsstudygroup.com/vi/">https://000005.awsstudygroup.com/vi/&lt;/a>&lt;br>Amazon RDS Documentation: &lt;a href="https://docs.aws.amazon.com/rds/">https://docs.aws.amazon.com/rds/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Tuesday&lt;/td>
+ &lt;td>Designed and implemented the database schema for the Cloud-based E-Wallet project, including the User, Wallet and Transaction tables and their relationships.&lt;/td>
+ &lt;td>30/06/2026&lt;/td>
+ &lt;td>30/06/2026&lt;/td>
+ &lt;td>MySQL Documentation: &lt;a href="https://dev.mysql.com/doc/">https://dev.mysql.com/doc/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Wednesday&lt;/td>
+ &lt;td>Developed the authentication and authorization modules. Implemented user registration, login APIs and JWT-based authentication.&lt;/td>
+ &lt;td>01/07/2026&lt;/td>
+ &lt;td>01/07/2026&lt;/td>
+ &lt;td>JWT Documentation: &lt;a href="https://jwt.io/">https://jwt.io/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thursday&lt;/td>
+ &lt;td>Connected the backend application to the database. Implemented CRUD APIs for User and Wallet resources, tested database connectivity and handled common exceptions.&lt;/td>
+ &lt;td>02/07/2026&lt;/td>
+ &lt;td>02/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Friday&lt;/td>
+ &lt;td>Conducted a team meeting to review the implementation progress, reviewed source code, standardized API design and planned the Transaction module for the following week.&lt;/td>
+ &lt;td>03/07/2026&lt;/td>
+ &lt;td>03/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="weekly-achievements">Weekly Achievements&lt;/h3>
+&lt;ul>
+&lt;li>Gained practical knowledge of deploying and managing databases with Amazon RDS.&lt;/li>
+&lt;li>Successfully completed the Amazon RDS workshop.&lt;/li>
+&lt;li>Finalized the database schema for the Cloud-based E-Wallet system.&lt;/li>
+&lt;li>Implemented user authentication and connected the backend application to the database.&lt;/li>
+&lt;li>Developed the initial REST APIs to support the project&amp;rsquo;s core features.&lt;/li>
+&lt;/ul></description></item><item><title>Week 4 Worklog</title><link>https://ndth-101105.github.io/fcaj-report/1-worklog/1.4-week4/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/1-worklog/1.4-week4/</guid><description>&lt;h3 id="week-4-objectives">Week 4 Objectives&lt;/h3>
+&lt;ul>
+&lt;li>Learn Amazon S3 and its role in cloud applications.&lt;/li>
+&lt;li>Complete the Amazon S3 workshop.&lt;/li>
+&lt;li>Develop the core business features of the Cloud-based E-Wallet system.&lt;/li>
+&lt;li>Integrate cloud storage with the backend application and perform functional testing.&lt;/li>
+&lt;/ul>
+&lt;h3 id="tasks-completed-this-week">Tasks Completed This Week&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Day&lt;/th>
+ &lt;th>Task&lt;/th>
+ &lt;th>Start Date&lt;/th>
+ &lt;th>Completion Date&lt;/th>
+ &lt;th>References&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Monday&lt;/td>
+ &lt;td>Studied Amazon S3, Buckets, Object Storage, Bucket Policies and IAM Policies. Completed the Amazon S3 workshop by creating and managing an S3 bucket.&lt;/td>
+ &lt;td>06/07/2026&lt;/td>
+ &lt;td>06/07/2026&lt;/td>
+ &lt;td>FCAJ YouTube Playlist&lt;br>AWS Study Group (Amazon S3 Workshop): &lt;a href="https://000057.awsstudygroup.com/">https://000057.awsstudygroup.com/&lt;/a>&lt;br>Amazon S3 Documentation: &lt;a href="https://docs.aws.amazon.com/s3/">https://docs.aws.amazon.com/s3/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Tuesday&lt;/td>
+ &lt;td>Integrated Amazon S3 into the project for storing user profile images and application files. Developed APIs for uploading and retrieving files from S3.&lt;/td>
+ &lt;td>07/07/2026&lt;/td>
+ &lt;td>07/07/2026&lt;/td>
+ &lt;td>Amazon S3 Documentation: &lt;a href="https://docs.aws.amazon.com/s3/">https://docs.aws.amazon.com/s3/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Wednesday&lt;/td>
+ &lt;td>Developed the wallet management and transaction modules. Implemented APIs for depositing funds, transferring money and viewing transaction history.&lt;/td>
+ &lt;td>08/07/2026&lt;/td>
+ &lt;td>08/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thursday&lt;/td>
+ &lt;td>Tested the implemented APIs using Postman. Verified the interaction between the backend, database and Amazon S3, and resolved integration issues.&lt;/td>
+ &lt;td>09/07/2026&lt;/td>
+ &lt;td>09/07/2026&lt;/td>
+ &lt;td>Postman Documentation: &lt;a href="https://learning.postman.com/">https://learning.postman.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Friday&lt;/td>
+ &lt;td>Conducted a team meeting to review project progress, performed code reviews, updated technical documentation and planned the AWS deployment tasks for the following week.&lt;/td>
+ &lt;td>10/07/2026&lt;/td>
+ &lt;td>10/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="weekly-achievements">Weekly Achievements&lt;/h3>
+&lt;ul>
+&lt;li>Gained practical experience with Amazon S3 and cloud object storage.&lt;/li>
+&lt;li>Successfully completed the Amazon S3 workshop.&lt;/li>
+&lt;li>Integrated Amazon S3 into the Cloud-based E-Wallet application.&lt;/li>
+&lt;li>Implemented the core wallet and transaction features.&lt;/li>
+&lt;li>Completed functional testing and resolved integration issues, preparing the application for deployment.&lt;/li>
+&lt;/ul></description></item><item><title>Week 5 Worklog</title><link>https://ndth-101105.github.io/fcaj-report/1-worklog/1.5-week5/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/1-worklog/1.5-week5/</guid><description>&lt;h3 id="week-5-objectives">Week 5 Objectives&lt;/h3>
+&lt;ul>
+&lt;li>Learn Docker and the application deployment workflow on AWS.&lt;/li>
+&lt;li>Complete the Docker and Amazon EC2 deployment workshops.&lt;/li>
+&lt;li>Deploy the backend of the Cloud-based E-Wallet project to AWS.&lt;/li>
+&lt;li>Configure the deployment environment and validate the system.&lt;/li>
+&lt;/ul>
+&lt;h3 id="tasks-completed-this-week">Tasks Completed This Week&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Day&lt;/th>
+ &lt;th>Task&lt;/th>
+ &lt;th>Start Date&lt;/th>
+ &lt;th>Completion Date&lt;/th>
+ &lt;th>References&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Monday&lt;/td>
+ &lt;td>Studied Docker concepts including Docker Images, Containers and Docker Compose. Created a Dockerfile for the backend application and verified the container locally.&lt;/td>
+ &lt;td>13/07/2026&lt;/td>
+ &lt;td>13/07/2026&lt;/td>
+ &lt;td>FCAJ YouTube Playlist&lt;br>AWS Study Group (Deploy Application on Docker Workshop): &lt;a href="https://000015.awsstudygroup.com/">https://000015.awsstudygroup.com/&lt;/a>&lt;br>Docker Documentation: &lt;a href="https://docs.docker.com/">https://docs.docker.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Tuesday&lt;/td>
+ &lt;td>Learned the deployment workflow for Amazon EC2. Configured Security Groups, Key Pairs and the runtime environment for the application server.&lt;/td>
+ &lt;td>14/07/2026&lt;/td>
+ &lt;td>14/07/2026&lt;/td>
+ &lt;td>AWS Study Group (Deploy Application on Docker Workshop - EC2 section): &lt;a href="https://000015.awsstudygroup.com/5-configure-ec2/">https://000015.awsstudygroup.com/5-configure-ec2/&lt;/a>&lt;br>Amazon EC2 Documentation: &lt;a href="https://docs.aws.amazon.com/ec2/">https://docs.aws.amazon.com/ec2/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Wednesday&lt;/td>
+ &lt;td>Deployed the backend application to Amazon EC2 using Docker. Configured environment variables, connected the application to the database and verified external access.&lt;/td>
+ &lt;td>15/07/2026&lt;/td>
+ &lt;td>15/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thursday&lt;/td>
+ &lt;td>Performed deployment testing, evaluated system performance, resolved configuration issues and optimized the application startup process.&lt;/td>
+ &lt;td>16/07/2026&lt;/td>
+ &lt;td>16/07/2026&lt;/td>
+ &lt;td>Docker Documentation: &lt;a href="https://docs.docker.com/">https://docs.docker.com/&lt;/a>&lt;br>AWS Documentation: &lt;a href="https://docs.aws.amazon.com/">https://docs.aws.amazon.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Friday&lt;/td>
+ &lt;td>Conducted a team review of the deployment results, updated the deployment guide and planned the monitoring and logging tasks for the following week.&lt;/td>
+ &lt;td>17/07/2026&lt;/td>
+ &lt;td>17/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="weekly-achievements">Weekly Achievements&lt;/h3>
+&lt;ul>
+&lt;li>Gained practical experience with Docker containerization.&lt;/li>
+&lt;li>Successfully completed the Docker and Amazon EC2 deployment workshops.&lt;/li>
+&lt;li>Deployed the Cloud-based E-Wallet backend to AWS.&lt;/li>
+&lt;li>Verified the application&amp;rsquo;s core functionality in the deployment environment.&lt;/li>
+&lt;li>Updated the deployment documentation and prepared for the monitoring and optimization phase.&lt;/li>
+&lt;/ul></description></item><item><title>Week 6 Worklog</title><link>https://ndth-101105.github.io/fcaj-report/1-worklog/1.6-week6/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/1-worklog/1.6-week6/</guid><description>&lt;h3 id="week-6-objectives">Week 6 Objectives&lt;/h3>
+&lt;ul>
+&lt;li>Learn AWS monitoring and management services.&lt;/li>
+&lt;li>Complete the Amazon CloudWatch workshop.&lt;/li>
+&lt;li>Monitor the deployed application and evaluate its performance.&lt;/li>
+&lt;li>Improve system performance, strengthen security and resolve deployment issues.&lt;/li>
+&lt;/ul>
+&lt;h3 id="tasks-completed-this-week">Tasks Completed This Week&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Day&lt;/th>
+ &lt;th>Task&lt;/th>
+ &lt;th>Start Date&lt;/th>
+ &lt;th>Completion Date&lt;/th>
+ &lt;th>References&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Monday&lt;/td>
+ &lt;td>Studied Amazon CloudWatch, including Metrics, Logs and Alarms. Completed the CloudWatch workshop and configured monitoring for the EC2 instance and application.&lt;/td>
+ &lt;td>20/07/2026&lt;/td>
+ &lt;td>20/07/2026&lt;/td>
+ &lt;td>FCAJ YouTube Playlist&lt;br>AWS Study Group (Amazon CloudWatch Workshop): &lt;a href="https://000008.awsstudygroup.com/vi/">https://000008.awsstudygroup.com/vi/&lt;/a>&lt;br>Amazon CloudWatch Documentation: &lt;a href="https://docs.aws.amazon.com/cloudwatch/">https://docs.aws.amazon.com/cloudwatch/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Tuesday&lt;/td>
+ &lt;td>Configured application logging and collected backend logs. Monitored EC2 CPU, memory, disk and network usage to evaluate system performance.&lt;/td>
+ &lt;td>21/07/2026&lt;/td>
+ &lt;td>21/07/2026&lt;/td>
+ &lt;td>Amazon CloudWatch Documentation: &lt;a href="https://docs.aws.amazon.com/cloudwatch/">https://docs.aws.amazon.com/cloudwatch/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Wednesday&lt;/td>
+ &lt;td>Reviewed and optimized the system configuration. Audited Security Groups, IAM policies and environment variables to improve the application&amp;rsquo;s security posture.&lt;/td>
+ &lt;td>22/07/2026&lt;/td>
+ &lt;td>22/07/2026&lt;/td>
+ &lt;td>AWS Well-Architected Framework: &lt;a href="https://docs.aws.amazon.com/wellarchitected/">https://docs.aws.amazon.com/wellarchitected/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thursday&lt;/td>
+ &lt;td>Performed integration and functional testing. Fixed deployment issues and optimized backend performance based on testing results.&lt;/td>
+ &lt;td>23/07/2026&lt;/td>
+ &lt;td>23/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Friday&lt;/td>
+ &lt;td>Held a team meeting to review project progress, performed code reviews, updated the technical documentation and prepared the final development tasks for the following week.&lt;/td>
+ &lt;td>24/07/2026&lt;/td>
+ &lt;td>24/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="weekly-achievements">Weekly Achievements&lt;/h3>
+&lt;ul>
+&lt;li>Gained practical experience with Amazon CloudWatch for monitoring AWS resources and applications.&lt;/li>
+&lt;li>Successfully completed the Amazon CloudWatch workshop.&lt;/li>
+&lt;li>Configured application logging and established a monitoring system.&lt;/li>
+&lt;li>Improved the application&amp;rsquo;s security configuration and overall performance.&lt;/li>
+&lt;li>Completed integration testing and resolved critical issues before the final project phase.&lt;/li>
+&lt;/ul></description></item><item><title>Week 7 Worklog</title><link>https://ndth-101105.github.io/fcaj-report/1-worklog/1.7-week7/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/1-worklog/1.7-week7/</guid><description>&lt;h3 id="week-7-objectives">Week 7 Objectives&lt;/h3>
+&lt;ul>
+&lt;li>Complete the remaining features of the Cloud-based E-Wallet project.&lt;/li>
+&lt;li>Perform comprehensive system testing.&lt;/li>
+&lt;li>Improve application performance and user experience.&lt;/li>
+&lt;li>Prepare the technical documentation and project demonstration.&lt;/li>
+&lt;/ul>
+&lt;h3 id="tasks-completed-this-week">Tasks Completed This Week&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Day&lt;/th>
+ &lt;th>Task&lt;/th>
+ &lt;th>Start Date&lt;/th>
+ &lt;th>Completion Date&lt;/th>
+ &lt;th>References&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Monday&lt;/td>
+ &lt;td>Studied the AWS Well-Architected Framework and cloud deployment best practices, applying its principles to review the security and reliability of the deployed system.&lt;/td>
+ &lt;td>27/07/2026&lt;/td>
+ &lt;td>27/07/2026&lt;/td>
+ &lt;td>FCAJ YouTube Playlist&lt;br>AWS Well-Architected Framework: &lt;a href="https://docs.aws.amazon.com/wellarchitected/">https://docs.aws.amazon.com/wellarchitected/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Tuesday&lt;/td>
+ &lt;td>Completed the remaining application features, including user profile management, error handling and API refinements. Reviewed the overall business workflow of the e-wallet system.&lt;/td>
+ &lt;td>28/07/2026&lt;/td>
+ &lt;td>28/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Wednesday&lt;/td>
+ &lt;td>Performed comprehensive system testing, including functional testing, integration testing and API validation. Fixed issues identified during the testing process.&lt;/td>
+ &lt;td>29/07/2026&lt;/td>
+ &lt;td>29/07/2026&lt;/td>
+ &lt;td>Postman Documentation: &lt;a href="https://learning.postman.com/">https://learning.postman.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thursday&lt;/td>
+ &lt;td>Finalized the technical documentation, installation guide and user manual. Updated the project README and cloud architecture diagram on GitHub.&lt;/td>
+ &lt;td>30/07/2026&lt;/td>
+ &lt;td>30/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Friday&lt;/td>
+ &lt;td>Conducted a full project demonstration rehearsal, reviewed the implementation results, assigned presentation responsibilities and prepared for the final workshop presentation.&lt;/td>
+ &lt;td>31/07/2026&lt;/td>
+ &lt;td>31/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="weekly-achievements">Weekly Achievements&lt;/h3>
+&lt;ul>
+&lt;li>Completed the core features of the Cloud-based E-Wallet application.&lt;/li>
+&lt;li>Successfully performed end-to-end system testing and resolved outstanding issues.&lt;/li>
+&lt;li>Finalized the technical documentation and user guides.&lt;/li>
+&lt;li>Prepared the project for the final demonstration and workshop presentation.&lt;/li>
+&lt;/ul></description></item><item><title>Week 8 Worklog</title><link>https://ndth-101105.github.io/fcaj-report/1-worklog/1.8-week8/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/1-worklog/1.8-week8/</guid><description>&lt;h3 id="week-8-objectives">Week 8 Objectives&lt;/h3>
+&lt;ul>
+&lt;li>Finalize the Cloud-based E-Wallet project.&lt;/li>
+&lt;li>Summarize the AWS workshops and learning outcomes.&lt;/li>
+&lt;li>Complete the project report website using Hugo.&lt;/li>
+&lt;li>Prepare the final presentation and submit the workshop report.&lt;/li>
+&lt;/ul>
+&lt;h3 id="tasks-completed-this-week">Tasks Completed This Week&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Day&lt;/th>
+ &lt;th>Task&lt;/th>
+ &lt;th>Start Date&lt;/th>
+ &lt;th>Completion Date&lt;/th>
+ &lt;th>References&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Monday&lt;/td>
+ &lt;td>Reviewed the entire Cloud-based E-Wallet project, verified the source code, technical documentation and AWS deployment.&lt;/td>
+ &lt;td>03/08/2026&lt;/td>
+ &lt;td>03/08/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Tuesday&lt;/td>
+ &lt;td>Compiled the completed AWS workshops, updated the architecture diagrams, deployment results and supporting screenshots for the final report.&lt;/td>
+ &lt;td>04/08/2026&lt;/td>
+ &lt;td>04/08/2026&lt;/td>
+ &lt;td>AWS Study Group&lt;br>FCAJ YouTube Playlist&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Wednesday&lt;/td>
+ &lt;td>Finalized the Hugo report website by completing the Worklog, Workshop, Blog, Self-Evaluation, Feedback and References sections. Verified the website layout and navigation.&lt;/td>
+ &lt;td>05/08/2026&lt;/td>
+ &lt;td>05/08/2026&lt;/td>
+ &lt;td>Hugo Documentation: &lt;a href="https://gohugo.io/documentation/">https://gohugo.io/documentation/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thursday&lt;/td>
+ &lt;td>Prepared the final presentation, rehearsed the project demonstration and reviewed all report content and website links.&lt;/td>
+ &lt;td>06/08/2026&lt;/td>
+ &lt;td>06/08/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Friday&lt;/td>
+ &lt;td>Completed the final report, deployed the Hugo website to GitHub Pages, submitted the website link through the FCAJ Portal and concluded the internship program.&lt;/td>
+ &lt;td>07/08/2026&lt;/td>
+ &lt;td>07/08/2026&lt;/td>
+ &lt;td>GitHub Pages Documentation: &lt;a href="https://docs.github.com/en/pages">https://docs.github.com/en/pages&lt;/a>&lt;br>FCAJ Portal&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="weekly-achievements">Weekly Achievements&lt;/h3>
+&lt;ul>
+&lt;li>Successfully completed the Cloud-based E-Wallet project and maintained a stable AWS deployment.&lt;/li>
+&lt;li>Summarized the AWS workshops and key knowledge gained throughout the FCAJ internship.&lt;/li>
+&lt;li>Built and published the complete Hugo report website on GitHub Pages.&lt;/li>
+&lt;li>Successfully completed the project demonstration and submitted the workshop report on time.&lt;/li>
+&lt;li>Strengthened practical experience in AWS Cloud services, application deployment and collaborative software development.&lt;/li>
+&lt;/ul></description></item></channel></rss>

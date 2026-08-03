@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nhật ký công việc on Báo cáo thực tập</title><link>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/</link><description>Recent content in Nhật ký công việc on Báo cáo thực tập</description><generator>Hugo</generator><language>vi</language><atom:link href="https://ndth-101105.github.io/fcaj-report/vi/1-worklog/index.xml" rel="self" type="application/rss+xml"/><item><title>Worklog Tuần 1</title><link>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.1-week1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.1-week1/</guid><description>&lt;h3 id="mục-tiêu-tuần-1">Mục tiêu Tuần 1&lt;/h3>
+&lt;ul>
+&lt;li>Làm quen với chương trình thực tập FCAJ và lộ trình học AWS.&lt;/li>
+&lt;li>Học các khái niệm nền tảng về Điện toán đám mây (Cloud Computing) và các dịch vụ AWS cần thiết cho dự án.&lt;/li>
+&lt;li>Hoàn thành các bài lab AWS nhập môn để chuẩn bị môi trường phát triển.&lt;/li>
+&lt;li>Khởi động dự án Cloud-based E-Wallet bằng cách phân tích yêu cầu và lên kế hoạch triển khai.&lt;/li>
+&lt;/ul>
+&lt;h3 id="công-việc-đã-hoàn-thành-trong-tuần">Công việc đã hoàn thành trong tuần&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Thứ&lt;/th>
+ &lt;th>Công việc&lt;/th>
+ &lt;th>Ngày bắt đầu&lt;/th>
+ &lt;th>Ngày hoàn thành&lt;/th>
+ &lt;th>Tài liệu tham khảo&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Thứ Hai&lt;/td>
+ &lt;td>Tham gia buổi orientation của FCAJ, xem lại lộ trình học và yêu cầu các bài lab, thành lập nhóm dự án, chọn đề tài &lt;strong>Cloud-based E-Wallet&lt;/strong> và phân công nhiệm vụ.&lt;/td>
+ &lt;td>15/06/2026&lt;/td>
+ &lt;td>15/06/2026&lt;/td>
+ &lt;td>Playlist YouTube FCAJ: &lt;a href="https://www.youtube.com/playlist?list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i">https://www.youtube.com/playlist?list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Ba&lt;/td>
+ &lt;td>Học các khái niệm nền tảng về Cloud Computing và chương trình AWS Free Tier, bao gồm tạo tài khoản và cơ chế quản lý chi phí với $200 credit.&lt;/td>
+ &lt;td>16/06/2026&lt;/td>
+ &lt;td>16/06/2026&lt;/td>
+ &lt;td>AWS Study Group Workshop: &lt;a href="https://000001.awsstudygroup.com/vi/">https://000001.awsstudygroup.com/vi/&lt;/a>&lt;br>AWS Documentation: &lt;a href="https://docs.aws.amazon.com/">https://docs.aws.amazon.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Tư&lt;/td>
+ &lt;td>Học các khái niệm IAM gồm Root User, IAM Users, IAM Groups, IAM Roles và xác thực đa yếu tố (MFA). Hoàn thành bài lab IAM và cấu hình phân quyền người dùng.&lt;/td>
+ &lt;td>17/06/2026&lt;/td>
+ &lt;td>17/06/2026&lt;/td>
+ &lt;td>AWS Study Group (IAM Workshop): &lt;a href="https://000002.awsstudygroup.com/vi/">https://000002.awsstudygroup.com/vi/&lt;/a>&lt;br>AWS IAM User Guide: &lt;a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/">https://docs.aws.amazon.com/IAM/latest/UserGuide/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Năm&lt;/td>
+ &lt;td>Cài đặt Git, Docker Desktop, Visual Studio Code, Hugo và AWS CLI. Hoàn thành bài lab AWS CLI và kiểm tra kết nối tới tài khoản AWS.&lt;/td>
+ &lt;td>18/06/2026&lt;/td>
+ &lt;td>18/06/2026&lt;/td>
+ &lt;td>AWS Study Group (AWS CLI Workshop): &lt;a href="https://000011.awsstudygroup.com/">https://000011.awsstudygroup.com/&lt;/a>&lt;br>AWS CLI User Guide: &lt;a href="https://docs.aws.amazon.com/cli/latest/userguide/">https://docs.aws.amazon.com/cli/latest/userguide/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Sáu&lt;/td>
+ &lt;td>Phân tích yêu cầu dự án Cloud-based E-Wallet, xác định các chức năng cốt lõi, lựa chọn dịch vụ AWS sử dụng (EC2, RDS, Amazon S3, IAM), tạo GitHub repository và khởi tạo cấu trúc dự án.&lt;/td>
+ &lt;td>19/06/2026&lt;/td>
+ &lt;td>19/06/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="kết-quả-đạt-được-trong-tuần">Kết quả đạt được trong tuần&lt;/h3>
+&lt;ul>
+&lt;li>Hiểu rõ mục tiêu và lộ trình học của chương trình thực tập FCAJ.&lt;/li>
+&lt;li>Nắm được kiến thức nền tảng về Cloud Computing và các dịch vụ AWS.&lt;/li>
+&lt;li>Hoàn thành các bài lab AWS nhập môn về AWS Account, IAM và AWS CLI.&lt;/li>
+&lt;li>Chuẩn bị xong môi trường phát triển với Git, Docker Desktop, Hugo, Visual Studio Code và AWS CLI.&lt;/li>
+&lt;li>Hoàn thành phân tích yêu cầu ban đầu, lên kế hoạch dự án và khởi tạo repository cho dự án Cloud-based E-Wallet.&lt;/li>
+&lt;/ul></description></item><item><title>Worklog Tuần 2</title><link>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.2-week2/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.2-week2/</guid><description>&lt;h3 id="mục-tiêu-tuần-2">Mục tiêu Tuần 2&lt;/h3>
+&lt;ul>
+&lt;li>Học các dịch vụ AWS cần thiết để triển khai ứng dụng trên cloud.&lt;/li>
+&lt;li>Hiểu về Amazon EC2, Amazon VPC và Security Groups.&lt;/li>
+&lt;li>Hoàn thành các bài lab về networking và compute trên AWS.&lt;/li>
+&lt;li>Thiết kế kiến trúc cloud và khởi tạo dự án Cloud-based E-Wallet.&lt;/li>
+&lt;/ul>
+&lt;h3 id="công-việc-đã-hoàn-thành-trong-tuần">Công việc đã hoàn thành trong tuần&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Thứ&lt;/th>
+ &lt;th>Công việc&lt;/th>
+ &lt;th>Ngày bắt đầu&lt;/th>
+ &lt;th>Ngày hoàn thành&lt;/th>
+ &lt;th>Tài liệu tham khảo&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Thứ Hai&lt;/td>
+ &lt;td>Học về Amazon EC2, Instance Types, AMI, Key Pairs và Security Groups. Hoàn thành bài lab EC2 bằng cách khởi tạo instance và kết nối qua SSH.&lt;/td>
+ &lt;td>22/06/2026&lt;/td>
+ &lt;td>22/06/2026&lt;/td>
+ &lt;td>Playlist YouTube FCAJ&lt;br>AWS Study Group (Amazon EC2 Workshop): &lt;a href="https://000004.awsstudygroup.com/vi/">https://000004.awsstudygroup.com/vi/&lt;/a>&lt;br>Tài liệu Amazon EC2: &lt;a href="https://docs.aws.amazon.com/ec2/">https://docs.aws.amazon.com/ec2/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Ba&lt;/td>
+ &lt;td>Học về Amazon VPC, Public và Private Subnets, Route Tables và Internet Gateway. Hoàn thành bài lab networking VPC.&lt;/td>
+ &lt;td>23/06/2026&lt;/td>
+ &lt;td>23/06/2026&lt;/td>
+ &lt;td>AWS Study Group (Amazon VPC Workshop): &lt;a href="https://000003.awsstudygroup.com/vi/">https://000003.awsstudygroup.com/vi/&lt;/a>&lt;br>Tài liệu Amazon VPC: &lt;a href="https://docs.aws.amazon.com/vpc/">https://docs.aws.amazon.com/vpc/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Tư&lt;/td>
+ &lt;td>Thiết kế kiến trúc cloud ban đầu cho hệ thống Cloud-based E-Wallet. Xác định các dịch vụ AWS cần thiết cho phần backend, database và lưu trữ.&lt;/td>
+ &lt;td>24/06/2026&lt;/td>
+ &lt;td>24/06/2026&lt;/td>
+ &lt;td>AWS Architecture Center: &lt;a href="https://aws.amazon.com/architecture/">https://aws.amazon.com/architecture/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Năm&lt;/td>
+ &lt;td>Khởi tạo dự án backend, thiết kế cấu trúc source code, triển khai khung REST API cơ bản và thiết kế database schema cho các entity User, Wallet và Transaction.&lt;/td>
+ &lt;td>25/06/2026&lt;/td>
+ &lt;td>25/06/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Sáu&lt;/td>
+ &lt;td>Cùng nhóm review lại kiến trúc hệ thống, chuẩn hóa quy trình làm việc trên GitHub và lên kế hoạch công việc phát triển cho tuần tiếp theo.&lt;/td>
+ &lt;td>26/06/2026&lt;/td>
+ &lt;td>26/06/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="kết-quả-đạt-được-trong-tuần">Kết quả đạt được trong tuần&lt;/h3>
+&lt;ul>
+&lt;li>Nắm vững kiến thức về Amazon EC2, Amazon VPC và Security Groups.&lt;/li>
+&lt;li>Hoàn thành các bài lab nhập môn về EC2 và VPC.&lt;/li>
+&lt;li>Hoàn thành thiết kế kiến trúc cloud ban đầu cho dự án Cloud-based E-Wallet.&lt;/li>
+&lt;li>Khởi tạo dự án backend và hoàn thành phiên bản đầu tiên của database schema.&lt;/li>
+&lt;li>Thiết lập quy trình làm việc nhóm và chuẩn bị cho giai đoạn triển khai.&lt;/li>
+&lt;/ul></description></item><item><title>Worklog Tuần 3</title><link>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.3-week3/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.3-week3/</guid><description>&lt;h3 id="mục-tiêu-tuần-3">Mục tiêu Tuần 3&lt;/h3>
+&lt;ul>
+&lt;li>Học về Amazon RDS và quản lý cơ sở dữ liệu trên AWS.&lt;/li>
+&lt;li>Hoàn thành bài lab Amazon RDS.&lt;/li>
+&lt;li>Phát triển database và các chức năng backend cốt lõi cho dự án Cloud-based E-Wallet.&lt;/li>
+&lt;li>Kết nối ứng dụng backend với cơ sở dữ liệu.&lt;/li>
+&lt;/ul>
+&lt;h3 id="công-việc-đã-hoàn-thành-trong-tuần">Công việc đã hoàn thành trong tuần&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Thứ&lt;/th>
+ &lt;th>Công việc&lt;/th>
+ &lt;th>Ngày bắt đầu&lt;/th>
+ &lt;th>Ngày hoàn thành&lt;/th>
+ &lt;th>Tài liệu tham khảo&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Thứ Hai&lt;/td>
+ &lt;td>Học về Amazon RDS, các database engine được hỗ trợ, cấu hình DB Instance, chiến lược backup và triển khai Multi-AZ. Hoàn thành bài lab nhập môn Amazon RDS.&lt;/td>
+ &lt;td>29/06/2026&lt;/td>
+ &lt;td>29/06/2026&lt;/td>
+ &lt;td>Playlist YouTube FCAJ&lt;br>AWS Study Group (Amazon RDS Workshop): &lt;a href="https://000005.awsstudygroup.com/vi/">https://000005.awsstudygroup.com/vi/&lt;/a>&lt;br>Tài liệu Amazon RDS: &lt;a href="https://docs.aws.amazon.com/rds/">https://docs.aws.amazon.com/rds/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Ba&lt;/td>
+ &lt;td>Thiết kế và triển khai database schema cho dự án Cloud-based E-Wallet, bao gồm các bảng User, Wallet, Transaction và mối quan hệ giữa chúng.&lt;/td>
+ &lt;td>30/06/2026&lt;/td>
+ &lt;td>30/06/2026&lt;/td>
+ &lt;td>Tài liệu MySQL: &lt;a href="https://dev.mysql.com/doc/">https://dev.mysql.com/doc/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Tư&lt;/td>
+ &lt;td>Phát triển module xác thực và phân quyền. Triển khai API đăng ký, đăng nhập người dùng và xác thực bằng JWT.&lt;/td>
+ &lt;td>01/07/2026&lt;/td>
+ &lt;td>01/07/2026&lt;/td>
+ &lt;td>Tài liệu JWT: &lt;a href="https://jwt.io/">https://jwt.io/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Năm&lt;/td>
+ &lt;td>Kết nối ứng dụng backend với cơ sở dữ liệu. Triển khai các API CRUD cho tài nguyên User và Wallet, kiểm tra kết nối database và xử lý các exception phổ biến.&lt;/td>
+ &lt;td>02/07/2026&lt;/td>
+ &lt;td>02/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Sáu&lt;/td>
+ &lt;td>Họp nhóm để review tiến độ triển khai, review source code, chuẩn hóa thiết kế API và lên kế hoạch cho module Transaction ở tuần tiếp theo.&lt;/td>
+ &lt;td>03/07/2026&lt;/td>
+ &lt;td>03/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="kết-quả-đạt-được-trong-tuần">Kết quả đạt được trong tuần&lt;/h3>
+&lt;ul>
+&lt;li>Nắm được kiến thức thực hành về triển khai và quản lý cơ sở dữ liệu với Amazon RDS.&lt;/li>
+&lt;li>Hoàn thành bài lab Amazon RDS.&lt;/li>
+&lt;li>Hoàn thiện database schema cho hệ thống Cloud-based E-Wallet.&lt;/li>
+&lt;li>Triển khai xác thực người dùng và kết nối ứng dụng backend với cơ sở dữ liệu.&lt;/li>
+&lt;li>Phát triển các REST API ban đầu để hỗ trợ các tính năng cốt lõi của dự án.&lt;/li>
+&lt;/ul></description></item><item><title>Worklog Tuần 4</title><link>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.4-week4/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.4-week4/</guid><description>&lt;h3 id="mục-tiêu-tuần-4">Mục tiêu Tuần 4&lt;/h3>
+&lt;ul>
+&lt;li>Học về Amazon S3 và vai trò của nó trong các ứng dụng cloud.&lt;/li>
+&lt;li>Hoàn thành bài lab Amazon S3.&lt;/li>
+&lt;li>Phát triển các tính năng nghiệp vụ cốt lõi của hệ thống Cloud-based E-Wallet.&lt;/li>
+&lt;li>Tích hợp cloud storage với ứng dụng backend và kiểm thử chức năng.&lt;/li>
+&lt;/ul>
+&lt;h3 id="công-việc-đã-hoàn-thành-trong-tuần">Công việc đã hoàn thành trong tuần&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Thứ&lt;/th>
+ &lt;th>Công việc&lt;/th>
+ &lt;th>Ngày bắt đầu&lt;/th>
+ &lt;th>Ngày hoàn thành&lt;/th>
+ &lt;th>Tài liệu tham khảo&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Thứ Hai&lt;/td>
+ &lt;td>Học về Amazon S3, Buckets, Object Storage, Bucket Policies và IAM Policies. Hoàn thành bài lab Amazon S3 bằng cách tạo và quản lý một S3 bucket.&lt;/td>
+ &lt;td>06/07/2026&lt;/td>
+ &lt;td>06/07/2026&lt;/td>
+ &lt;td>Playlist YouTube FCAJ&lt;br>AWS Study Group (Amazon S3 Workshop): &lt;a href="https://000057.awsstudygroup.com/">https://000057.awsstudygroup.com/&lt;/a>&lt;br>Tài liệu Amazon S3: &lt;a href="https://docs.aws.amazon.com/s3/">https://docs.aws.amazon.com/s3/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Ba&lt;/td>
+ &lt;td>Tích hợp Amazon S3 vào dự án để lưu trữ ảnh đại diện người dùng và các file của ứng dụng. Phát triển API để upload và lấy file từ S3.&lt;/td>
+ &lt;td>07/07/2026&lt;/td>
+ &lt;td>07/07/2026&lt;/td>
+ &lt;td>Tài liệu Amazon S3: &lt;a href="https://docs.aws.amazon.com/s3/">https://docs.aws.amazon.com/s3/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Tư&lt;/td>
+ &lt;td>Phát triển module quản lý ví và giao dịch. Triển khai API nạp tiền, chuyển tiền và xem lịch sử giao dịch.&lt;/td>
+ &lt;td>08/07/2026&lt;/td>
+ &lt;td>08/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Năm&lt;/td>
+ &lt;td>Kiểm thử các API đã triển khai bằng Postman. Xác minh sự tương tác giữa backend, database và Amazon S3, xử lý các vấn đề tích hợp.&lt;/td>
+ &lt;td>09/07/2026&lt;/td>
+ &lt;td>09/07/2026&lt;/td>
+ &lt;td>Tài liệu Postman: &lt;a href="https://learning.postman.com/">https://learning.postman.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Sáu&lt;/td>
+ &lt;td>Họp nhóm để review tiến độ dự án, thực hiện code review, cập nhật tài liệu kỹ thuật và lên kế hoạch triển khai AWS cho tuần tiếp theo.&lt;/td>
+ &lt;td>10/07/2026&lt;/td>
+ &lt;td>10/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="kết-quả-đạt-được-trong-tuần">Kết quả đạt được trong tuần&lt;/h3>
+&lt;ul>
+&lt;li>Có kinh nghiệm thực hành với Amazon S3 và lưu trữ đối tượng trên cloud.&lt;/li>
+&lt;li>Hoàn thành bài lab Amazon S3.&lt;/li>
+&lt;li>Tích hợp Amazon S3 vào ứng dụng Cloud-based E-Wallet.&lt;/li>
+&lt;li>Triển khai các tính năng cốt lõi về ví và giao dịch.&lt;/li>
+&lt;li>Hoàn thành kiểm thử chức năng và xử lý các vấn đề tích hợp, chuẩn bị ứng dụng cho việc triển khai.&lt;/li>
+&lt;/ul></description></item><item><title>Worklog Tuần 5</title><link>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.5-week5/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.5-week5/</guid><description>&lt;h3 id="mục-tiêu-tuần-5">Mục tiêu Tuần 5&lt;/h3>
+&lt;ul>
+&lt;li>Học về Docker và quy trình triển khai ứng dụng trên AWS.&lt;/li>
+&lt;li>Hoàn thành bài lab Docker và triển khai trên Amazon EC2.&lt;/li>
+&lt;li>Triển khai backend của dự án Cloud-based E-Wallet lên AWS.&lt;/li>
+&lt;li>Cấu hình môi trường triển khai và kiểm tra hệ thống.&lt;/li>
+&lt;/ul>
+&lt;h3 id="công-việc-đã-hoàn-thành-trong-tuần">Công việc đã hoàn thành trong tuần&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Thứ&lt;/th>
+ &lt;th>Công việc&lt;/th>
+ &lt;th>Ngày bắt đầu&lt;/th>
+ &lt;th>Ngày hoàn thành&lt;/th>
+ &lt;th>Tài liệu tham khảo&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Thứ Hai&lt;/td>
+ &lt;td>Học các khái niệm Docker gồm Docker Images, Containers và Docker Compose. Tạo Dockerfile cho ứng dụng backend và kiểm tra container ở local.&lt;/td>
+ &lt;td>13/07/2026&lt;/td>
+ &lt;td>13/07/2026&lt;/td>
+ &lt;td>Playlist YouTube FCAJ&lt;br>AWS Study Group (Deploy Application on Docker Workshop): &lt;a href="https://000015.awsstudygroup.com/">https://000015.awsstudygroup.com/&lt;/a>&lt;br>Tài liệu Docker: &lt;a href="https://docs.docker.com/">https://docs.docker.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Ba&lt;/td>
+ &lt;td>Học quy trình triển khai trên Amazon EC2. Cấu hình Security Groups, Key Pairs và môi trường runtime cho application server.&lt;/td>
+ &lt;td>14/07/2026&lt;/td>
+ &lt;td>14/07/2026&lt;/td>
+ &lt;td>AWS Study Group (phần cấu hình EC2 trong Docker Workshop): &lt;a href="https://000015.awsstudygroup.com/5-configure-ec2/">https://000015.awsstudygroup.com/5-configure-ec2/&lt;/a>&lt;br>Tài liệu Amazon EC2: &lt;a href="https://docs.aws.amazon.com/ec2/">https://docs.aws.amazon.com/ec2/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Tư&lt;/td>
+ &lt;td>Triển khai ứng dụng backend lên Amazon EC2 bằng Docker. Cấu hình biến môi trường, kết nối ứng dụng với database và kiểm tra truy cập từ bên ngoài.&lt;/td>
+ &lt;td>15/07/2026&lt;/td>
+ &lt;td>15/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Năm&lt;/td>
+ &lt;td>Kiểm thử việc triển khai, đánh giá hiệu năng hệ thống, xử lý các vấn đề cấu hình và tối ưu quá trình khởi động ứng dụng.&lt;/td>
+ &lt;td>16/07/2026&lt;/td>
+ &lt;td>16/07/2026&lt;/td>
+ &lt;td>Tài liệu Docker: &lt;a href="https://docs.docker.com/">https://docs.docker.com/&lt;/a>&lt;br>Tài liệu AWS: &lt;a href="https://docs.aws.amazon.com/">https://docs.aws.amazon.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Sáu&lt;/td>
+ &lt;td>Cùng nhóm review kết quả triển khai, cập nhật tài liệu hướng dẫn deploy và lên kế hoạch cho công việc monitoring/logging ở tuần tiếp theo.&lt;/td>
+ &lt;td>17/07/2026&lt;/td>
+ &lt;td>17/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="kết-quả-đạt-được-trong-tuần">Kết quả đạt được trong tuần&lt;/h3>
+&lt;ul>
+&lt;li>Có kinh nghiệm thực hành với containerization bằng Docker.&lt;/li>
+&lt;li>Hoàn thành bài lab Docker và triển khai trên Amazon EC2.&lt;/li>
+&lt;li>Triển khai thành công backend của Cloud-based E-Wallet lên AWS.&lt;/li>
+&lt;li>Kiểm tra được các chức năng cốt lõi của ứng dụng trong môi trường triển khai.&lt;/li>
+&lt;li>Cập nhật tài liệu triển khai và chuẩn bị cho giai đoạn monitoring, tối ưu hóa.&lt;/li>
+&lt;/ul></description></item><item><title>Worklog Tuần 6</title><link>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.6-week6/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.6-week6/</guid><description>&lt;h3 id="mục-tiêu-tuần-6">Mục tiêu Tuần 6&lt;/h3>
+&lt;ul>
+&lt;li>Học về các dịch vụ giám sát và quản lý trên AWS.&lt;/li>
+&lt;li>Hoàn thành bài lab Amazon CloudWatch.&lt;/li>
+&lt;li>Giám sát ứng dụng đã triển khai và đánh giá hiệu năng.&lt;/li>
+&lt;li>Cải thiện hiệu năng hệ thống, tăng cường bảo mật và xử lý các vấn đề triển khai.&lt;/li>
+&lt;/ul>
+&lt;h3 id="công-việc-đã-hoàn-thành-trong-tuần">Công việc đã hoàn thành trong tuần&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Thứ&lt;/th>
+ &lt;th>Công việc&lt;/th>
+ &lt;th>Ngày bắt đầu&lt;/th>
+ &lt;th>Ngày hoàn thành&lt;/th>
+ &lt;th>Tài liệu tham khảo&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Thứ Hai&lt;/td>
+ &lt;td>Học về Amazon CloudWatch, bao gồm Metrics, Logs và Alarms. Hoàn thành bài lab CloudWatch và cấu hình giám sát cho EC2 instance và ứng dụng.&lt;/td>
+ &lt;td>20/07/2026&lt;/td>
+ &lt;td>20/07/2026&lt;/td>
+ &lt;td>Playlist YouTube FCAJ&lt;br>AWS Study Group (Amazon CloudWatch Workshop): &lt;a href="https://000008.awsstudygroup.com/vi/">https://000008.awsstudygroup.com/vi/&lt;/a>&lt;br>Tài liệu Amazon CloudWatch: &lt;a href="https://docs.aws.amazon.com/cloudwatch/">https://docs.aws.amazon.com/cloudwatch/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Ba&lt;/td>
+ &lt;td>Cấu hình logging cho ứng dụng và thu thập log backend. Giám sát CPU, bộ nhớ, ổ đĩa và mạng của EC2 để đánh giá hiệu năng hệ thống.&lt;/td>
+ &lt;td>21/07/2026&lt;/td>
+ &lt;td>21/07/2026&lt;/td>
+ &lt;td>Tài liệu Amazon CloudWatch: &lt;a href="https://docs.aws.amazon.com/cloudwatch/">https://docs.aws.amazon.com/cloudwatch/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Tư&lt;/td>
+ &lt;td>Review và tối ưu cấu hình hệ thống. Kiểm tra lại Security Groups, IAM policies và biến môi trường để cải thiện tính bảo mật của ứng dụng.&lt;/td>
+ &lt;td>22/07/2026&lt;/td>
+ &lt;td>22/07/2026&lt;/td>
+ &lt;td>AWS Well-Architected Framework: &lt;a href="https://docs.aws.amazon.com/wellarchitected/">https://docs.aws.amazon.com/wellarchitected/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Năm&lt;/td>
+ &lt;td>Thực hiện kiểm thử tích hợp và chức năng. Sửa các vấn đề triển khai và tối ưu hiệu năng backend dựa trên kết quả kiểm thử.&lt;/td>
+ &lt;td>23/07/2026&lt;/td>
+ &lt;td>23/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Sáu&lt;/td>
+ &lt;td>Họp nhóm để review tiến độ dự án, thực hiện code review, cập nhật tài liệu kỹ thuật và chuẩn bị các công việc phát triển cuối cùng cho tuần tiếp theo.&lt;/td>
+ &lt;td>24/07/2026&lt;/td>
+ &lt;td>24/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="kết-quả-đạt-được-trong-tuần">Kết quả đạt được trong tuần&lt;/h3>
+&lt;ul>
+&lt;li>Có kinh nghiệm thực hành với Amazon CloudWatch để giám sát tài nguyên và ứng dụng AWS.&lt;/li>
+&lt;li>Hoàn thành bài lab Amazon CloudWatch.&lt;/li>
+&lt;li>Cấu hình logging cho ứng dụng và thiết lập hệ thống giám sát.&lt;/li>
+&lt;li>Cải thiện cấu hình bảo mật và hiệu năng tổng thể của ứng dụng.&lt;/li>
+&lt;li>Hoàn thành kiểm thử tích hợp và xử lý các vấn đề quan trọng trước giai đoạn cuối của dự án.&lt;/li>
+&lt;/ul></description></item><item><title>Worklog Tuần 7</title><link>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.7-week7/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.7-week7/</guid><description>&lt;h3 id="mục-tiêu-tuần-7">Mục tiêu Tuần 7&lt;/h3>
+&lt;ul>
+&lt;li>Hoàn thiện các tính năng còn lại của dự án Cloud-based E-Wallet.&lt;/li>
+&lt;li>Thực hiện kiểm thử toàn diện hệ thống.&lt;/li>
+&lt;li>Cải thiện hiệu năng ứng dụng và trải nghiệm người dùng.&lt;/li>
+&lt;li>Chuẩn bị tài liệu kỹ thuật và bài demo dự án.&lt;/li>
+&lt;/ul>
+&lt;h3 id="công-việc-đã-hoàn-thành-trong-tuần">Công việc đã hoàn thành trong tuần&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Thứ&lt;/th>
+ &lt;th>Công việc&lt;/th>
+ &lt;th>Ngày bắt đầu&lt;/th>
+ &lt;th>Ngày hoàn thành&lt;/th>
+ &lt;th>Tài liệu tham khảo&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Thứ Hai&lt;/td>
+ &lt;td>Học về AWS Well-Architected Framework và các best practice khi triển khai trên cloud, áp dụng để review lại tính bảo mật và độ tin cậy của hệ thống đã triển khai.&lt;/td>
+ &lt;td>27/07/2026&lt;/td>
+ &lt;td>27/07/2026&lt;/td>
+ &lt;td>Playlist YouTube FCAJ&lt;br>AWS Well-Architected Framework: &lt;a href="https://docs.aws.amazon.com/wellarchitected/">https://docs.aws.amazon.com/wellarchitected/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Ba&lt;/td>
+ &lt;td>Hoàn thiện các tính năng còn lại của ứng dụng, gồm quản lý hồ sơ người dùng, xử lý lỗi và tinh chỉnh API. Review lại toàn bộ luồng nghiệp vụ của hệ thống ví điện tử.&lt;/td>
+ &lt;td>28/07/2026&lt;/td>
+ &lt;td>28/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Tư&lt;/td>
+ &lt;td>Thực hiện kiểm thử toàn diện hệ thống, gồm functional testing, integration testing và validate API. Sửa các lỗi phát hiện được trong quá trình kiểm thử.&lt;/td>
+ &lt;td>29/07/2026&lt;/td>
+ &lt;td>29/07/2026&lt;/td>
+ &lt;td>Tài liệu Postman: &lt;a href="https://learning.postman.com/">https://learning.postman.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Năm&lt;/td>
+ &lt;td>Hoàn thiện tài liệu kỹ thuật, hướng dẫn cài đặt và user manual. Cập nhật README dự án và sơ đồ kiến trúc cloud trên GitHub.&lt;/td>
+ &lt;td>30/07/2026&lt;/td>
+ &lt;td>30/07/2026&lt;/td>
+ &lt;td>GitHub Documentation: &lt;a href="https://docs.github.com/">https://docs.github.com/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Sáu&lt;/td>
+ &lt;td>Tổng duyệt toàn bộ bài demo dự án, review lại kết quả triển khai, phân công trách nhiệm thuyết trình và chuẩn bị cho buổi trình bày workshop cuối cùng.&lt;/td>
+ &lt;td>31/07/2026&lt;/td>
+ &lt;td>31/07/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="kết-quả-đạt-được-trong-tuần">Kết quả đạt được trong tuần&lt;/h3>
+&lt;ul>
+&lt;li>Hoàn thành các tính năng cốt lõi của ứng dụng Cloud-based E-Wallet.&lt;/li>
+&lt;li>Thực hiện thành công kiểm thử end-to-end hệ thống và xử lý các vấn đề còn tồn đọng.&lt;/li>
+&lt;li>Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng.&lt;/li>
+&lt;li>Chuẩn bị dự án cho buổi demo cuối cùng và trình bày workshop.&lt;/li>
+&lt;/ul></description></item><item><title>Worklog Tuần 8</title><link>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.8-week8/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ndth-101105.github.io/fcaj-report/vi/1-worklog/1.8-week8/</guid><description>&lt;h3 id="mục-tiêu-tuần-8">Mục tiêu Tuần 8&lt;/h3>
+&lt;ul>
+&lt;li>Hoàn thiện dự án Cloud-based E-Wallet.&lt;/li>
+&lt;li>Tổng kết các bài lab AWS đã hoàn thành và kết quả học tập.&lt;/li>
+&lt;li>Hoàn thành website báo cáo thực tập bằng Hugo.&lt;/li>
+&lt;li>Chuẩn bị bài thuyết trình cuối kỳ và nộp báo cáo workshop.&lt;/li>
+&lt;/ul>
+&lt;h3 id="công-việc-đã-hoàn-thành-trong-tuần">Công việc đã hoàn thành trong tuần&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Thứ&lt;/th>
+ &lt;th>Công việc&lt;/th>
+ &lt;th>Ngày bắt đầu&lt;/th>
+ &lt;th>Ngày hoàn thành&lt;/th>
+ &lt;th>Tài liệu tham khảo&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Thứ Hai&lt;/td>
+ &lt;td>Review lại toàn bộ dự án Cloud-based E-Wallet, kiểm tra source code, tài liệu kỹ thuật và việc triển khai trên AWS.&lt;/td>
+ &lt;td>03/08/2026&lt;/td>
+ &lt;td>03/08/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Ba&lt;/td>
+ &lt;td>Tổng hợp lại các bài lab AWS đã hoàn thành, cập nhật sơ đồ kiến trúc, kết quả triển khai và ảnh chụp minh họa cho báo cáo cuối kỳ.&lt;/td>
+ &lt;td>04/08/2026&lt;/td>
+ &lt;td>04/08/2026&lt;/td>
+ &lt;td>AWS Study Group&lt;br>Playlist YouTube FCAJ&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Tư&lt;/td>
+ &lt;td>Hoàn thiện website báo cáo Hugo bằng cách hoàn tất các mục Worklog, Workshop, Blog, Tự đánh giá, Feedback và References. Kiểm tra lại bố cục và điều hướng của website.&lt;/td>
+ &lt;td>05/08/2026&lt;/td>
+ &lt;td>05/08/2026&lt;/td>
+ &lt;td>Tài liệu Hugo: &lt;a href="https://gohugo.io/documentation/">https://gohugo.io/documentation/&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Năm&lt;/td>
+ &lt;td>Chuẩn bị bài thuyết trình cuối kỳ, tổng duyệt phần demo dự án và review lại toàn bộ nội dung báo cáo cùng các link trên website.&lt;/td>
+ &lt;td>06/08/2026&lt;/td>
+ &lt;td>06/08/2026&lt;/td>
+ &lt;td>GitHub Repository: &lt;a href="https://github.com/CmnguyenK106/Cloud-based-E-Wallet-">https://github.com/CmnguyenK106/Cloud-based-E-Wallet-&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Thứ Sáu&lt;/td>
+ &lt;td>Hoàn thành báo cáo cuối kỳ, deploy website Hugo lên GitHub Pages, nộp link website qua FCAJ Portal và kết thúc chương trình thực tập.&lt;/td>
+ &lt;td>07/08/2026&lt;/td>
+ &lt;td>07/08/2026&lt;/td>
+ &lt;td>Tài liệu GitHub Pages: &lt;a href="https://docs.github.com/en/pages">https://docs.github.com/en/pages&lt;/a>&lt;br>FCAJ Portal&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="kết-quả-đạt-được-trong-tuần">Kết quả đạt được trong tuần&lt;/h3>
+&lt;ul>
+&lt;li>Hoàn thành thành công dự án Cloud-based E-Wallet và duy trì việc triển khai ổn định trên AWS.&lt;/li>
+&lt;li>Tổng kết các bài lab AWS và kiến thức quan trọng đã học được trong suốt kỳ thực tập FCAJ.&lt;/li>
+&lt;li>Xây dựng và publish thành công toàn bộ website báo cáo Hugo lên GitHub Pages.&lt;/li>
+&lt;li>Hoàn thành thành công bài demo dự án và nộp báo cáo workshop đúng hạn.&lt;/li>
+&lt;li>Củng cố kinh nghiệm thực hành về các dịch vụ AWS Cloud, triển khai ứng dụng và làm việc nhóm trong phát triển phần mềm.&lt;/li>
+&lt;/ul></description></item></channel></rss>
