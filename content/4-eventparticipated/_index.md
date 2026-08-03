@@ -32,3 +32,17 @@ pre : " <b> 4. </b> "
 **Brief description:** A monthly community event with 5 sharing sessions from different speakers: a personal career journey and an agentic cloud-operations platform (Cloud Thinker), a Vietnamese-language Voice AI architecture being deployed at banks (R AI), a DevOps Agent that automatically investigates infrastructure incidents (Cloud Kinetics), an Amazon Q application for CV screening in recruitment (Noventiq), and a security architecture for connecting an AI agent to an MCP server via a private VPC connection.
 
 **Outcomes/value gained:** Gained a more practical view of choosing between single-agent and multi-agent architecture depending on the problem, learned more about the security pattern for connecting an agent to an MCP server in an enterprise environment, and gained perspective on tech job-market trends amid rapid AI development.
+
+### Event 3
+
+**Event name:** Agent Forge – Deep Dive Day 1 (AWS First Cloud Journey AI)
+
+**Time:** Saturday, August 1, 2026, 09:00 - 12:00
+
+**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City
+
+**Role in the event:** Attendee
+
+**Brief description:** Day 1 of a 3-day deep-dive workshop on Agentic AI and Amazon Bedrock AgentCore, presented by Nghia Tran (Agentic Solutions Architect) and Anh Pham (Cloud Consultant, G-AsiaPacific Vietnam). Covered the fundamentals of Agentic AI, the basic agent architecture (LLM, memory, tools, guardrails), standardized communication protocols (MCP and A2A), the Strands Agents SDK, the Kiro AI IDE, and the core AgentCore services (Runtime, Gateway, Identity, and more), followed by a hands-on lab deploying a basic AI agent with AgentCore Runtime and Amazon Cognito authentication.
+
+**Outcomes/value gained:** Gained a clearer understanding of what separates a production-ready AI agent from a simple chatbot prototype (session isolation, memory, monitoring, governance), learned how MCP and A2A standardize agent-to-tool and agent-to-agent communication, and got hands-on experience deploying and invoking an AI agent using AgentCore Runtime.
